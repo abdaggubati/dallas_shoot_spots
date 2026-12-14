@@ -30,7 +30,8 @@ class _HomeScreenState extends State<HomeScreen> {
         index: _tab,
         children: [
           const MapScreen(),
-          SpotListScreen(spots: store.all, emptyText: 'No spots yet.'),
+          SpotListScreen(
+              spots: store.visible, emptyText: 'No spots in this area yet.'),
           SpotListScreen(
             spots: store.favorites,
             emptyText:
@@ -44,6 +45,24 @@ class _HomeScreenState extends State<HomeScreen> {
       appBar: AppBar(
         title: const Text(AppConfig.appName),
         actions: [
+          PopupMenuButton<Region>(
+            tooltip: 'Choose area',
+            initialValue: store.region,
+            onSelected: (r) => store.region = r,
+            itemBuilder: (_) => [
+              for (final r in AppConfig.regions)
+                PopupMenuItem(value: r, child: Text(r.name)),
+            ],
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8),
+              child: Row(children: [
+                const Icon(Icons.place_outlined, size: 20),
+                const SizedBox(width: 4),
+                Text(store.region.name),
+                const Icon(Icons.arrow_drop_down),
+              ]),
+            ),
+          ),
           IconButton(
             tooltip: 'About and rules',
             icon: const Icon(Icons.info_outline),

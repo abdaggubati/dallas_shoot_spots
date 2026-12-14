@@ -16,12 +16,29 @@ class MapScreen extends StatefulWidget {
 }
 
 class _MapScreenState extends State<MapScreen> {
+  final _map = MapController();
   Set<ShootType> _filter = {};
+  Region? _shownRegion;
+
+  @override
+  void dispose() {
+    _map.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
-    final spots = store.all.where((s) => matchesFilter(s, _filter)).toList();
+    final spots =
+        store.visible.where((s) => matchesFilter(s, _filter)).toList();
+
+    // Recenter the map when the user switches area.
+    final region = store.region;
+    if (_shownRegion != null && _shownRegion!.name != region.name) {
+      WidgetsBinding.instance.addPostFrameCallback(
+          (_) => _map.move(region.center, region.zoom));
+    }
+    _shownRegion = region;
     final scheme = Theme.of(context).colorScheme;
 
     return Column(
@@ -32,9 +49,10 @@ class _MapScreenState extends State<MapScreen> {
         ),
         Expanded(
           child: FlutterMap(
+            mapController: _map,
             options: MapOptions(
-              initialCenter: AppConfig.dallas,
-              initialZoom: 11.5,
+              initialCenter: region.center,
+              initialZoom: region.zoom,
               onLongPress: (tapPosition, point) => Navigator.of(context).push(
                 MaterialPageRoute(
                   builder: (_) => AddSpotScreen(initialLocation: point),

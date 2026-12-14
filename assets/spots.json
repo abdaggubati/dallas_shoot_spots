@@ -29,7 +29,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "ronald-kirk",
@@ -58,7 +59,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "reunion-tower",
@@ -86,7 +88,8 @@
    "drone": {
     "status": "authorization",
     "note": "Downtown Class B airspace; LAANC authorization required, and you need the property owner's OK to launch here."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "dealey-plaza",
@@ -114,7 +117,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "pioneer-plaza",
@@ -143,7 +147,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "klyde-warren",
@@ -172,7 +177,8 @@
    "drone": {
     "status": "permit",
     "note": "Park rules say drones need a Part 107 operator and a park permit, on top of FAA LAANC authorization for the Class B airspace."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "arts-district",
@@ -200,7 +206,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "deep-ellum",
@@ -229,7 +236,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "bishop-arts",
@@ -257,7 +265,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "arboretum",
@@ -285,7 +294,8 @@
    "drone": {
     "status": "permit",
     "note": "Private garden: no drone flights without the Arboretum's written approval, plus FAA LAANC authorization."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "white-rock-sunset-bay",
@@ -314,7 +324,8 @@
    "drone": {
     "status": "permit",
     "note": "City park: launching or landing a drone needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "flagpole-hill",
@@ -342,7 +353,8 @@
    "drone": {
     "status": "permit",
     "note": "City park: drone launch needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "katy-trail",
@@ -370,7 +382,8 @@
    "drone": {
     "status": "avoid",
     "note": "Close to Dallas Love Field approach paths. Class B from the ground up; LAANC ceilings here are very low or zero. Plan ground shots instead."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "fair-park",
@@ -399,7 +412,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "heritage-village",
@@ -427,7 +441,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "thanksgiving-square",
@@ -455,7 +470,8 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "lake-cliff",
@@ -483,7 +499,8 @@
    "drone": {
     "status": "permit",
     "note": "City park: drone launch needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "cedar-ridge",
@@ -511,7 +528,8 @@
    "drone": {
     "status": "permit",
     "note": "Nature preserve: drones are not appropriate without the preserve's permission. Check airspace with a LAANC app too."
-   }
+   },
+   "region": "Dallas"
   },
   {
    "id": "farmers-market",
@@ -539,7 +557,274 @@
    "drone": {
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
-   }
+   },
+   "region": "Dallas"
+  },
+  {
+   "id": "fw-water-gardens",
+   "name": "Fort Worth Water Gardens",
+   "area": "Downtown Fort Worth",
+   "lat": 32.7477,
+   "lng": -97.327,
+   "types": [
+    "urban",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Late afternoon; overcast for even light on the concrete",
+   "tips": [
+    "Terraced concrete and cascading pools designed by Philip Johnson.",
+    "The Active Pool's steep steps make dramatic low-angle shots; be careful on wet edges.",
+    "Slow shutter (1/4 s or slower) turns the falls silky."
+   ],
+   "parking": "Metered street parking and convention center garages.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Casual and unobtrusive nature photography is fine.",
+    "commercial": "Paid shoots, and staged portraits with props, lighting or setups, need a Fort Worth Parks photography permit (817-392-5700). Fines can reach $500.",
+    "url": "https://www.fortworthtexas.gov/departments/parks/services/park-reservation/photo-permits"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "City park: Fort Worth restricts drones in parks without a permit. Fort Worth also sits under DFW Class B and near Meacham, Alliance and NAS JRB Class D airspace, so get FAA LAANC authorization too."
+   },
+   "region": "Fort Worth"
+  },
+  {
+   "id": "sundance-square",
+   "name": "Sundance Square Plaza",
+   "area": "Downtown Fort Worth",
+   "lat": 32.7535,
+   "lng": -97.3315,
+   "types": [
+    "urban",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Blue hour when the plaza lights and mural glow",
+   "tips": [
+    "Big open plaza with the Chisholm Trail mural and lit fountains.",
+    "Busy on weekend nights and during events.",
+    "Only the plaza, courtyard and Scat Jazz alley are open for shoots."
+   ],
+   "parking": "Free weekend parking in the Sundance garages (check current rules).",
+   "access": "Private property",
+   "permit": {
+    "personal": "Sundance Square is private: it asks everyone, including casual photographers, to request permission in advance.",
+    "commercial": "Submit the Film & Photography Request form; lights or multiple tripods need insurance and an indemnity agreement.",
+    "url": "https://sundancesquare.com/new-photo-form/"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Private property: drone footage needs Sundance Square's advance permission, plus FAA LAANC authorization."
+   },
+   "region": "Fort Worth"
+  },
+  {
+   "id": "stockyards",
+   "name": "Fort Worth Stockyards",
+   "area": "Stockyards National Historic District",
+   "lat": 32.789,
+   "lng": -97.347,
+   "types": [
+    "portrait",
+    "urban",
+    "video"
+   ],
+   "bestTime": "Morning before crowds; the 11:30 am and 4 pm cattle drives for video",
+   "tips": [
+    "Brick streets, wooden pens, neon signs and longhorn cattle drives.",
+    "Exchange Ave gets crowded on weekends; shoot side streets and the pens.",
+    "Western wear and boots make this a favorite for engagement shoots."
+   ],
+   "parking": "Paid lots around Exchange Ave.",
+   "access": "Free to walk; private property",
+   "permit": {
+    "personal": "Personal photos are fine.",
+    "commercial": "Commercial photography or filming needs written permission from Stockyards management. Stockyards Heritage charges fees for commercial and special-event (bridal, engagement) shoots on its property.",
+    "url": "https://fortworth.com/film/film-permits"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
+   },
+   "region": "Fort Worth"
+  },
+  {
+   "id": "fw-botanic",
+   "name": "Fort Worth Botanic Garden & Japanese Garden",
+   "area": "Cultural District",
+   "lat": 32.74,
+   "lng": -97.364,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Spring and fall color; Japanese Garden maples in November",
+   "tips": [
+    "The Japanese Garden's koi ponds, bridges and maples are the signature shots.",
+    "The Rose Garden ramps and arbors work well for couples.",
+    "Arrive at opening for soft light and fewer visitors."
+   ],
+   "parking": "Free on-site lots.",
+   "access": "Ticketed garden",
+   "permit": {
+    "personal": "Casual photos for personal use are welcome with admission.",
+    "commercial": "Using the garden as a backdrop for portraits (engagement, family, senior, maternity and more) needs a paid photography pass; advertising or brand shoots need management approval and a daily fee.",
+    "url": "https://fwbg.org/plan-a-visit/photography/"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Garden grounds: no drones without the garden's written approval, plus FAA LAANC authorization."
+   },
+   "region": "Fort Worth"
+  },
+  {
+   "id": "kimbell",
+   "name": "Kimbell Art Museum grounds",
+   "area": "Cultural District",
+   "lat": 32.7487,
+   "lng": -97.365,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Late afternoon light on the Louis Kahn vaults",
+   "tips": [
+    "Kahn's travertine vaults and the Piano Pavilion's glass are minimalist favorites.",
+    "The yaupon holly grove and reflecting pools make clean portrait frames.",
+    "Museum grounds: keep it low-key and ask before using tripods."
+   ],
+   "parking": "Free museum lot.",
+   "access": "Free grounds (private museum)",
+   "permit": {
+    "personal": "Casual exterior photos are generally fine.",
+    "commercial": "Private museum property: contact the Kimbell before any professional shoot.",
+    "url": "https://kimbellart.org"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
+   },
+   "region": "Fort Worth"
+  },
+  {
+   "id": "modern-pond",
+   "name": "Modern Art Museum reflecting pond",
+   "area": "Cultural District",
+   "lat": 32.7493,
+   "lng": -97.363,
+   "types": [
+    "urban",
+    "skyline",
+    "video"
+   ],
+   "bestTime": "Sunset and blue hour reflections",
+   "tips": [
+    "Tadao Ando's glass pavilions float on a big reflecting pond.",
+    "Still evenings give mirror reflections; bring a polarizer for daytime.",
+    "Pairs well with the Kimbell across the street."
+   ],
+   "parking": "Free museum lot.",
+   "access": "Free grounds (private museum)",
+   "permit": {
+    "personal": "Casual exterior photos are generally fine.",
+    "commercial": "Private museum property: contact the Modern before any professional shoot.",
+    "url": "https://themodern.org"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
+   },
+   "region": "Fort Worth"
+  },
+  {
+   "id": "trinity-park",
+   "name": "Trinity Park & Trinity Trails",
+   "area": "Near West Side",
+   "lat": 32.756,
+   "lng": -97.355,
+   "types": [
+    "portrait",
+    "skyline",
+    "video"
+   ],
+   "bestTime": "Golden hour with the downtown skyline across the river",
+   "tips": [
+    "Riverside trees, the Trinity River and skyline views close to downtown.",
+    "Pedestrian bridges make good leading lines.",
+    "Watch for cyclists on the trail."
+   ],
+   "parking": "Free lots along University Dr and 7th St.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Casual and unobtrusive nature photography is fine.",
+    "commercial": "Paid shoots, and staged portraits with props, lighting or setups, need a Fort Worth Parks photography permit (817-392-5700). Fines can reach $500.",
+    "url": "https://www.fortworthtexas.gov/departments/parks/services/park-reservation/photo-permits"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "City park: Fort Worth restricts drones in parks without a permit. Fort Worth also sits under DFW Class B and near Meacham, Alliance and NAS JRB Class D airspace, so get FAA LAANC authorization too."
+   },
+   "region": "Fort Worth"
+  },
+  {
+   "id": "magnolia-ave",
+   "name": "Magnolia Avenue murals",
+   "area": "Near Southside",
+   "lat": 32.73,
+   "lng": -97.33,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Open shade in the afternoon; neon at night",
+   "tips": [
+    "Murals, bungalows and indie storefronts in a walkable strip.",
+    "Weekday mornings are quiet.",
+    "Ask shop owners before using their storefronts as a backdrop."
+   ],
+   "parking": "Free street parking.",
+   "access": "Free, public streets",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking streets or sidewalks needs a City of Fort Worth permit; private walls need the owner's OK.",
+    "url": "https://fortworth.com/film/film-permits"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
+   },
+   "region": "Fort Worth"
+  },
+  {
+   "id": "fw-nature-center",
+   "name": "Fort Worth Nature Center & Refuge",
+   "area": "Northwest Fort Worth (Lake Worth)",
+   "lat": 32.837,
+   "lng": -97.458,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Early morning for wildlife and mist on the marsh",
+   "tips": [
+    "Bison herd, prairie dogs and a boardwalk across the marsh.",
+    "A long lens (200 mm+) helps with wildlife; keep your distance from bison.",
+    "Over 3,600 acres: pick one trail per visit."
+   ],
+   "parking": "Free lots inside the refuge.",
+   "access": "Ticketed city nature preserve",
+   "permit": {
+    "personal": "Personal photos with admission.",
+    "commercial": "City-owned: professional sessions need a Fort Worth Parks permit; check with the Nature Center too.",
+    "url": "https://www.fortworthtexas.gov/departments/parks/services/park-reservation/photo-permits"
+   },
+   "drone": {
+    "status": "avoid",
+    "note": "Wildlife refuge next to NAS JRB Fort Worth Class D airspace: drones disturb animals and need permits. Plan ground shots."
+   },
+   "region": "Fort Worth"
   }
  ]
 }

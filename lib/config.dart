@@ -1,10 +1,25 @@
 import 'package:latlong2/latlong.dart';
 
+/// A part of the metroplex the user can switch to.
+class Region {
+  const Region(this.name, this.center, this.zoom);
+  final String name; // matches Spot.region; 'All DFW' shows everything
+  final LatLng center;
+  final double zoom;
+}
+
 /// App-wide settings. Change these before publishing.
 class AppConfig {
-  static const appName = 'Dallas Shoot Spots';
+  static const appName = 'DFW Shoot Spots';
 
-  /// Map center: downtown Dallas.
+  static const allDfw = Region('All DFW', LatLng(32.7800, -97.0700), 9.8);
+  static const regions = [
+    allDfw,
+    Region('Dallas', LatLng(32.7900, -96.8000), 11.5),
+    Region('Fort Worth', LatLng(32.7600, -97.3500), 11.5),
+  ];
+
+  /// Default pin for "Add spot" when no point was picked.
   static const dallas = LatLng(32.7790, -96.8000);
 
   /// Map tiles.
@@ -21,8 +36,9 @@ class AppConfig {
 
   /// Official links shown on every spot's rules section.
   static const b4uflyUrl = 'https://www.faa.gov/uas/getting_started/b4ufly';
-  static const laancUrl =
-      'https://www.faa.gov/uas/getting_started/laanc';
+  static const laancUrl = 'https://www.faa.gov/uas/getting_started/laanc';
   static const dallasFilmPermitUrl =
       'https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx';
+  static const fortWorthParkPermitUrl =
+      'https://www.fortworthtexas.gov/departments/parks/services/park-reservation/photo-permits';
 }

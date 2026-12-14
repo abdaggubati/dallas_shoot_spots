@@ -133,7 +133,10 @@ class _AddSpotScreenState extends State<AddSpotScreen> {
 
   Future<void> _save() async {
     if (!_form.currentState!.validate()) return;
+    final region = regionFor(_point.longitude);
+    final fortWorth = region == 'Fort Worth';
     final spot = Spot(
+      region: region,
       id: 'user-${DateTime.now().millisecondsSinceEpoch}',
       name: _name.text.trim(),
       area: _area.text.trim(),
@@ -143,12 +146,19 @@ class _AddSpotScreenState extends State<AddSpotScreen> {
       tips: const [],
       parking: '',
       access: 'Your own spot',
-      permit: const PermitInfo(
-        personal: 'Check who owns this place before you shoot.',
-        commercial:
-            'City of Dallas property needs a permit for commercial shoots and B-roll.',
-        url: AppConfig.dallasFilmPermitUrl,
-      ),
+      permit: fortWorth
+          ? const PermitInfo(
+              personal: 'Check who owns this place before you shoot.',
+              commercial:
+                  'Fort Worth parks need a permit for paid shoots and staged portraits.',
+              url: AppConfig.fortWorthParkPermitUrl,
+            )
+          : const PermitInfo(
+              personal: 'Check who owns this place before you shoot.',
+              commercial:
+                  'City of Dallas property needs a permit for commercial shoots and B-roll.',
+              url: AppConfig.dallasFilmPermitUrl,
+            ),
       drone: const DroneInfo(
         status: DroneStatus.unknown,
         note: 'Most of Dallas is controlled airspace. Check B4UFLY or a LAANC '

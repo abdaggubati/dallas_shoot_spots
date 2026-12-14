@@ -1,11 +1,11 @@
-# Dallas Shoot Spots
+# DFW Shoot Spots
 
 A Flutter app (iOS, Android, web, desktop) for finding photo and video
-locations around Dallas.
+locations around Dallas and Fort Worth.
 
 ## What's in version 0.1
 
-- **Map and list** of 19 starter spots, filterable by Portraits, Skyline,
+- **Map and list** of 28 starter spots across Dallas and Fort Worth, filterable by Portraits, Skyline,
   Urban and Video, with search.
 - **Light times** for each spot and the next 7 days: blue hour, golden hour,
   sunrise and sunset. Calculated on the device, so it works offline.
@@ -103,3 +103,8 @@ These matter because the app is meant to be public:
 - Dallas Arboretum photography policy:
   https://www.dallasarboretum.org/visitor-information/planning-your-visit/photography-policies/
 - FAA B4UFLY and LAANC: https://www.faa.gov/uas
+- Fort Worth Parks photography permits:
+  https://www.fortworthtexas.gov/departments/parks/services/park-reservation/photo-permits
+- Sundance Square photo and film requests: https://sundancesquare.com/new-photo-form/
+- Fort Worth Botanic Garden photography: https://fwbg.org/plan-a-visit/photography/
+- Fort Worth film permits (Stockyards, Downtown, Panther Island): https://fortworth.com/film/film-permits

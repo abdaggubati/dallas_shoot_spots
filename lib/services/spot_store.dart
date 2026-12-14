@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../config.dart';
 import '../models/spot.dart';
 
 /// Holds all spots: the built-in list plus the user's own, and favorites.
@@ -25,6 +26,20 @@ class SpotStore extends ChangeNotifier {
       all.where((s) => _favorites.contains(s.id)).toList();
 
   bool isFavorite(String id) => _favorites.contains(id);
+
+  /// Selected area of the metroplex (shared by the map and list tabs).
+  Region _region = AppConfig.allDfw;
+  Region get region => _region;
+  set region(Region r) {
+    _region = r;
+    notifyListeners();
+  }
+
+  bool inRegion(Spot s) =>
+      _region.name == AppConfig.allDfw.name || s.region == _region.name;
+
+  /// All spots in the selected area.
+  List<Spot> get visible => all.where(inRegion).toList();
 
   Spot? byId(String id) {
     for (final s in all) {

@@ -89,9 +89,13 @@ class Spot {
     required this.access,
     required this.permit,
     required this.drone,
+    this.region = 'Dallas',
     this.userAdded = false,
     this.notes = '',
   });
+
+  /// 'Dallas' or 'Fort Worth'.
+  final String region;
 
   final String id;
   final String name;
@@ -131,6 +135,8 @@ class Spot {
             (j['permit'] as Map?)?.cast<String, dynamic>() ?? const {}),
         drone: DroneInfo.fromJson(
             (j['drone'] as Map?)?.cast<String, dynamic>() ?? const {}),
+        region: j['region'] as String? ??
+            regionFor((j['lng'] as num).toDouble()),
         userAdded: j['userAdded'] as bool? ?? false,
         notes: j['notes'] as String? ?? '',
       );
@@ -148,7 +154,12 @@ class Spot {
         'access': access,
         'permit': permit.toJson(),
         'drone': drone.toJson(),
+        'region': region,
         'userAdded': userAdded,
         'notes': notes,
       };
 }
+
+/// Rough split of the metroplex: west of Grand Prairie counts as Fort Worth.
+String regionFor(double longitude) =>
+    longitude < -97.05 ? 'Fort Worth' : 'Dallas';
