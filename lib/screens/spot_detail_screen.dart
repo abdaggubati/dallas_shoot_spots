@@ -6,7 +6,7 @@ import '../main.dart';
 import '../models/spot.dart';
 import '../services/sun_times.dart';
 import '../services/weather_service.dart';
-import '../widgets/photo_carousel.dart';
+import '../widgets/photo_gallery.dart';
 import '../widgets/type_filter_bar.dart';
 
 class SpotDetailScreen extends StatefulWidget {
@@ -59,11 +59,17 @@ class _SpotDetailScreenState extends State<SpotDetailScreen> {
             ),
         ],
       ),
-      body: ListView(
+      // Wide screens: details on the left 70%, photo thumbnails on the
+      // right 30%. Phones: a thumbnail strip on top, details below.
+      body: LayoutBuilder(builder: (context, box) {
+        final wide = box.maxWidth >= 800;
+        final details = ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
-          PhotoCarousel(spot: spot),
-          const SizedBox(height: 12),
+          if (!wide) ...[
+            PhotoGallery(spot: spot, vertical: false),
+            const SizedBox(height: 12),
+          ],
           Text(spot.area, style: Theme.of(context).textTheme.titleMedium),
           const SizedBox(height: 8),
           Wrap(
@@ -203,7 +209,23 @@ class _SpotDetailScreenState extends State<SpotDetailScreen> {
             style: Theme.of(context).textTheme.bodySmall,
           ),
         ],
-      ),
+        );
+        if (!wide) return details;
+        return Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Expanded(flex: 7, child: details),
+            const VerticalDivider(width: 1),
+            Expanded(
+              flex: 3,
+              child: Padding(
+                padding: const EdgeInsets.all(12),
+                child: PhotoGallery(spot: spot),
+              ),
+            ),
+          ],
+        );
+      }),
     );
   }
 

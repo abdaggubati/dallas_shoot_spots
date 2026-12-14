@@ -841,6 +841,507 @@
    },
    "region": "Fort Worth",
    "photoRadius": 1500
+  },
+  {
+   "id": "arbor-hills",
+   "name": "Arbor Hills Nature Preserve",
+   "area": "Plano",
+   "region": "North DFW",
+   "lat": 33.0483,
+   "lng": -96.8504,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Golden hour from the observation tower",
+   "tips": [
+    "Rolling meadows, creek bottoms and an observation tower over the treetops.",
+    "Paved and dirt trails; the meadow is the classic family-portrait spot.",
+    "Very busy on spring weekends."
+   ],
+   "parking": "Free lot off Parker Rd.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Casual personal photos are generally fine.",
+    "commercial": "Most DFW cities require a permit for professional or paid photo sessions in city parks. Check with Plano Parks & Recreation before booking a client shoot."
+   },
+   "drone": {
+    "status": "permit",
+    "note": "City park: check Plano's park rules before launching, plus FAA LAANC authorization for the controlled airspace."
+   },
+   "photoRadius": 600
+  },
+  {
+   "id": "downtown-plano",
+   "name": "Historic Downtown Plano",
+   "area": "Plano",
+   "region": "North DFW",
+   "lat": 33.0198,
+   "lng": -96.6988,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Late afternoon on the brick storefronts",
+   "tips": [
+    "Brick streets, murals, the DART rail station and small-town storefronts.",
+    "Haggard Park next door adds trees and a gazebo.",
+    "Weeknights are quiet; First Friday events are busy."
+   ],
+   "parking": "Free garages near 15th St.",
+   "access": "Free, public streets",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking streets or sidewalks needs a Plano permit; shop fronts and private walls need the owner's OK."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
+   },
+   "photoRadius": 350
+  },
+  {
+   "id": "legacy-west",
+   "name": "Legacy West",
+   "area": "Plano",
+   "region": "North DFW",
+   "lat": 33.079,
+   "lng": -96.826,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Blue hour when the string lights come on",
+   "tips": [
+    "Polished retail streets, string lights and modern architecture.",
+    "Good for fashion and lifestyle looks.",
+    "Security may stop larger setups."
+   ],
+   "parking": "Free garages.",
+   "access": "Private shopping district",
+   "permit": {
+    "personal": "Casual photos are generally fine in public areas.",
+    "commercial": "Private property: get permission from Legacy West management before any professional or staged shoot."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
+   },
+   "photoRadius": 350
+  },
+  {
+   "id": "frisco-square",
+   "name": "Frisco Square",
+   "area": "Frisco",
+   "region": "North DFW",
+   "lat": 33.153,
+   "lng": -96.8235,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Evening, with the plaza fountains and city hall lit",
+   "tips": [
+    "Open plaza, city hall and tidy town-center streets.",
+    "Holiday lights in winter are a big draw.",
+    "Pin is approximate; check on arrival."
+   ],
+   "parking": "Free garages and street parking.",
+   "access": "Mixed public and private",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking streets or sidewalks needs a Frisco permit; shop fronts and private walls need the owner's OK."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
+   },
+   "photoRadius": 400
+  },
+  {
+   "id": "mckinney-square",
+   "name": "Historic Downtown McKinney",
+   "area": "McKinney",
+   "region": "North DFW",
+   "lat": 33.1976,
+   "lng": -96.6154,
+   "types": [
+    "urban",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Golden hour around the old courthouse",
+   "tips": [
+    "1876 courthouse square, brick shops and murals.",
+    "Holiday lights and Oktoberfest are busy but fun for video.",
+    "Side streets give quieter backdrops."
+   ],
+   "parking": "Free lots and street parking.",
+   "access": "Free, public streets",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking streets or sidewalks needs a McKinney permit; shop fronts and private walls need the owner's OK."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
+   },
+   "photoRadius": 400
+  },
+  {
+   "id": "denton-square",
+   "name": "Denton Courthouse-on-the-Square",
+   "area": "Denton",
+   "region": "North DFW",
+   "lat": 33.2148,
+   "lng": -97.1331,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Late afternoon; the courthouse lights up at night",
+   "tips": [
+    "1896 courthouse with towers and a lawn, ringed by music venues and murals.",
+    "College-town energy; lots of street life.",
+    "The courthouse lawn is county property."
+   ],
+   "parking": "Free street parking (time limits).",
+   "access": "Free, public grounds",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking streets or sidewalks needs a Denton permit; shop fronts and private walls need the owner's OK."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
+   },
+   "photoRadius": 400
+  },
+  {
+   "id": "addison-circle",
+   "name": "Addison Circle Park",
+   "area": "Addison",
+   "region": "North DFW",
+   "lat": 32.9578,
+   "lng": -96.8295,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Golden hour with the blue sculpture",
+   "tips": [
+    "Modern park with a big blue sculpture and lawn surrounded by apartments.",
+    "Clean minimalist backdrops.",
+    "Hosts Kaboom Town and other events; check the calendar."
+   ],
+   "parking": "Street parking and nearby garages.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Casual personal photos are generally fine.",
+    "commercial": "Most DFW cities require a permit for professional or paid photo sessions in city parks. Check with Addison Parks & Recreation before booking a client shoot."
+   },
+   "drone": {
+    "status": "avoid",
+    "note": "Very close to Addison Airport. LAANC ceilings here are very low or zero; plan ground shots."
+   },
+   "photoRadius": 350
+  },
+  {
+   "id": "las-colinas-mustangs",
+   "name": "Mustangs of Las Colinas",
+   "area": "Irving",
+   "region": "Mid-Cities",
+   "lat": 32.8697,
+   "lng": -96.9399,
+   "types": [
+    "urban",
+    "video"
+   ],
+   "bestTime": "Morning side light across the stream",
+   "tips": [
+    "Nine bronze mustangs galloping through a stream in Williams Square.",
+    "Low angles make them look like they're running at you.",
+    "Mandalay Canal nearby adds Venice-style walkways."
+   ],
+   "parking": "Paid garages around Williams Square.",
+   "access": "Free plaza",
+   "permit": {
+    "personal": "Casual photos are generally fine in public areas.",
+    "commercial": "Private property: get permission from the Williams Square property managers before any professional or staged shoot."
+   },
+   "drone": {
+    "status": "avoid",
+    "note": "Very close to DFW Airport and Love Field approach paths. LAANC ceilings here are very low or zero; plan ground shots."
+   },
+   "photoRadius": 350
+  },
+  {
+   "id": "grapevine-main",
+   "name": "Historic Main Street Grapevine",
+   "area": "Grapevine",
+   "region": "Mid-Cities",
+   "lat": 32.939,
+   "lng": -97.078,
+   "types": [
+    "urban",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Golden hour; Christmas lights in December",
+   "tips": [
+    "Victorian storefronts, the vintage railroad depot and wineries.",
+    "Big Christmas displays; Grapevine calls itself the Christmas Capital of Texas.",
+    "Weekday mornings are calm."
+   ],
+   "parking": "Free public lots off Main St.",
+   "access": "Free, public streets",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking streets or sidewalks needs a Grapevine permit; shop fronts and private walls need the owner's OK."
+   },
+   "drone": {
+    "status": "avoid",
+    "note": "Very close to DFW Airport. LAANC ceilings here are very low or zero; plan ground shots."
+   },
+   "photoRadius": 400
+  },
+  {
+   "id": "southlake-town-square",
+   "name": "Southlake Town Square",
+   "area": "Southlake",
+   "region": "Mid-Cities",
+   "lat": 32.9446,
+   "lng": -97.1346,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Evening with the town hall and gazebo lit",
+   "tips": [
+    "Colonial-style town hall, gazebo and fountain lawn.",
+    "Very clean, polished look for families.",
+    "Popular for holiday portraits."
+   ],
+   "parking": "Free garages and street parking.",
+   "access": "Private shopping district",
+   "permit": {
+    "personal": "Casual photos are generally fine in public areas.",
+    "commercial": "Private property: get permission from Southlake Town Square management before any professional or staged shoot."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
+   },
+   "photoRadius": 350
+  },
+  {
+   "id": "att-stadium",
+   "name": "AT&T Stadium & Entertainment District",
+   "area": "Arlington",
+   "region": "Mid-Cities",
+   "lat": 32.7473,
+   "lng": -97.0945,
+   "types": [
+    "urban",
+    "skyline",
+    "video"
+   ],
+   "bestTime": "Blue hour when the stadium glows",
+   "tips": [
+    "Huge modern stadium, Globe Life Field and Texas Live! nearby.",
+    "Wide lenses help with the scale.",
+    "Game and concert days bring crowds and traffic."
+   ],
+   "parking": "Paid lots; free on some non-event days.",
+   "access": "Private property",
+   "permit": {
+    "personal": "Casual photos are generally fine in public areas.",
+    "commercial": "Private property: get permission from the stadium owners before any professional or staged shoot."
+   },
+   "drone": {
+    "status": "avoid",
+    "note": "Stadium events have FAA temporary flight restrictions, and the area sits under DFW Class B. Avoid flying here."
+   },
+   "photoRadius": 600
+  },
+  {
+   "id": "river-legacy",
+   "name": "River Legacy Park",
+   "area": "Arlington",
+   "region": "Mid-Cities",
+   "lat": 32.78,
+   "lng": -97.114,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Morning light through the trees",
+   "tips": [
+    "Wooded trails, a lake and the Trinity River bottomland.",
+    "Dense trees give soft light even at midday.",
+    "Watch for cyclists on the paved trail."
+   ],
+   "parking": "Free lots off Green Oaks Blvd.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Casual personal photos are fine.",
+    "commercial": "River Legacy allows professional photography only by permit from Arlington Parks & Recreation (817-459-5473).",
+    "url": "https://riverlegacy.org"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "City park: check Arlington's park rules before launching, plus FAA LAANC authorization for the controlled airspace."
+   },
+   "photoRadius": 800
+  },
+  {
+   "id": "rockwall-harbor",
+   "name": "The Harbor Rockwall",
+   "area": "Rockwall",
+   "region": "East DFW",
+   "lat": 32.8975,
+   "lng": -96.4705,
+   "types": [
+    "skyline",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Sunset over Lake Ray Hubbard",
+   "tips": [
+    "Boardwalk and marina facing west over the lake: reliable sunsets.",
+    "Restaurants and a carousel for lifestyle shots.",
+    "Windy on the water; bring a sturdy tripod."
+   ],
+   "parking": "Free lots and garage.",
+   "access": "Private shopping district",
+   "permit": {
+    "personal": "Casual photos are generally fine in public areas.",
+    "commercial": "Private property: get permission from The Harbor management before any professional or staged shoot."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
+   },
+   "photoRadius": 500
+  },
+  {
+   "id": "cedar-hill-sp",
+   "name": "Cedar Hill State Park",
+   "area": "Cedar Hill",
+   "region": "South DFW",
+   "lat": 32.623,
+   "lng": -96.977,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Sunset on Joe Pool Lake",
+   "tips": [
+    "Lakeshore, prairie and the Penn Farm historic buildings.",
+    "Spring wildflowers on the prairie trails.",
+    "Pay the state park entry fee; reserve day passes on busy weekends."
+   ],
+   "parking": "Lots inside the park (entry fee).",
+   "access": "Texas state park (fee)",
+   "permit": {
+    "personal": "Personal photos are fine with park entry.",
+    "commercial": "Commercial filming and photography in state parks needs a Texas Parks & Wildlife permit, with insurance.",
+    "url": "https://tpwd.texas.gov/state-parks/park-information/park-requests-application"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Texas state parks allow drones only for filming with a park filming permit, plus FAA authorization."
+   },
+   "photoRadius": 1200
+  },
+  {
+   "id": "waxahachie-courthouse",
+   "name": "Ellis County Courthouse",
+   "area": "Waxahachie",
+   "region": "South DFW",
+   "lat": 32.3866,
+   "lng": -96.8484,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Late afternoon on the red granite and sandstone",
+   "tips": [
+    "One of Texas's most ornate 1890s courthouses, with carved faces on the stone.",
+    "Gingerbread Victorian houses on nearby streets.",
+    "The square is a common film location."
+   ],
+   "parking": "Free street parking.",
+   "access": "Free, public grounds",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking streets or sidewalks needs a Waxahachie permit; shop fronts and private walls need the owner's OK."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "South of the Dallas Class B core, but check B4UFLY or a LAANC app for this exact spot before flying."
+   },
+   "photoRadius": 400
+  },
+  {
+   "id": "ennis-bluebonnets",
+   "name": "Ennis Bluebonnet Trails",
+   "area": "Ennis",
+   "region": "South DFW",
+   "lat": 32.3293,
+   "lng": -96.6253,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "April, early morning or golden hour",
+   "tips": [
+    "40+ miles of mapped wildflower driving trails, peaking in April.",
+    "The city parks (Bluebonnet Park, Veterans Memorial Park) are the safe places to sit in the flowers.",
+    "Watch for fire ants and snakes; never trample a field."
+   ],
+   "parking": "Roadside on public roads only; park lots at city parks.",
+   "access": "Free trails; festival weekend admission",
+   "permit": {
+    "personal": "Many of the best fields are on private property. Shoot from the road or in the public parks, and never cross a fence without the owner's permission.",
+    "commercial": "Professional sessions in the city parks: check with the City of Ennis.",
+    "url": "https://www.bluebonnettrail.org/faq"
+   },
+   "drone": {
+    "status": "avoid",
+    "note": "The trail organizers say drones may not be flown over private property along the trails."
+   },
+   "photoRadius": 3000
+  },
+  {
+   "id": "granbury-square",
+   "name": "Granbury Historic Square",
+   "area": "Granbury",
+   "region": "West DFW",
+   "lat": 32.4421,
+   "lng": -97.7942,
+   "types": [
+    "urban",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Golden hour; the opera house lit at night",
+   "tips": [
+    "1891 courthouse, opera house and Lake Granbury a few blocks away.",
+    "Lake Granbury's City Beach gives easy sunset shots.",
+    "Friendly small-town vibe; weekends are busy."
+   ],
+   "parking": "Free street parking around the square.",
+   "access": "Free, public streets",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking streets or sidewalks needs a Granbury permit; shop fronts and private walls need the owner's OK."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Outside the DFW Class B core, but check B4UFLY or a LAANC app for this exact spot before flying."
+   },
+   "photoRadius": 500
   }
  ]
 }

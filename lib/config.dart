@@ -12,11 +12,16 @@ class Region {
 class AppConfig {
   static const appName = 'DFW Shoot Spots';
 
-  static const allDfw = Region('All DFW', LatLng(32.7800, -97.0700), 9.8);
+  static const allDfw = Region('All DFW', LatLng(32.7500, -97.1000), 8.8);
   static const regions = [
     allDfw,
     Region('Dallas', LatLng(32.7900, -96.8000), 11.5),
     Region('Fort Worth', LatLng(32.7600, -97.3500), 11.5),
+    Region('North DFW', LatLng(33.0900, -96.8500), 10.2), // Plano, Frisco, McKinney, Denton
+    Region('Mid-Cities', LatLng(32.8500, -97.0500), 10.5), // Irving, Grapevine, Arlington
+    Region('East DFW', LatLng(32.8800, -96.5500), 10.5), // Rockwall, Garland
+    Region('South DFW', LatLng(32.4800, -96.8500), 9.8), // Cedar Hill, Waxahachie, Ennis
+    Region('West DFW', LatLng(32.6000, -97.7000), 10.0), // Granbury, Weatherford
   ];
 
   /// Default pin for "Add spot" when no point was picked.

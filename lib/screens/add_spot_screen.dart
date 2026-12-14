@@ -133,7 +133,7 @@ class _AddSpotScreenState extends State<AddSpotScreen> {
 
   Future<void> _save() async {
     if (!_form.currentState!.validate()) return;
-    final region = regionFor(_point.longitude);
+    final region = regionFor(_point.latitude, _point.longitude);
     final fortWorth = region == 'Fort Worth';
     final spot = Spot(
       region: region,
@@ -152,6 +152,12 @@ class _AddSpotScreenState extends State<AddSpotScreen> {
               commercial:
                   'Fort Worth parks need a permit for paid shoots and staged portraits.',
               url: AppConfig.fortWorthParkPermitUrl,
+            )
+          : region != 'Dallas'
+          ? const PermitInfo(
+              personal: 'Check who owns this place before you shoot.',
+              commercial:
+                  'Most DFW cities need a permit for paid shoots in city parks. Check with the city.',
             )
           : const PermitInfo(
               personal: 'Check who owns this place before you shoot.',

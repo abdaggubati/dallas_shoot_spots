@@ -11,14 +11,14 @@ void main() {
         .map((e) => Spot.fromJson((e as Map).cast<String, dynamic>()))
         .toList();
 
-    expect(list.length, greaterThanOrEqualTo(25));
+    expect(list.length, greaterThanOrEqualTo(40));
     expect(list.map((s) => s.id).toSet().length, list.length,
         reason: 'spot ids must be unique');
 
     for (final s in list) {
       // Inside the greater Dallas area.
-      expect(s.location.latitude, inInclusiveRange(32.5, 33.2));
-      expect(s.location.longitude, inInclusiveRange(-97.6, -96.4));
+      expect(s.location.latitude, inInclusiveRange(32.2, 33.4));
+      expect(s.location.longitude, inInclusiveRange(-97.9, -96.3));
       expect(s.types, isNotEmpty, reason: s.name);
 
       final again = Spot.fromJson(

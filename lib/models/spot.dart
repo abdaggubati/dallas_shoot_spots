@@ -1,5 +1,7 @@
 import 'package:latlong2/latlong.dart';
 
+import '../config.dart';
+
 /// Kinds of shoots a spot is good for.
 enum ShootType {
   portrait('portrait', 'Portraits'),
@@ -141,7 +143,8 @@ class Spot {
         drone: DroneInfo.fromJson(
             (j['drone'] as Map?)?.cast<String, dynamic>() ?? const {}),
         region: j['region'] as String? ??
-            regionFor((j['lng'] as num).toDouble()),
+            regionFor(
+                (j['lat'] as num).toDouble(), (j['lng'] as num).toDouble()),
         photoRadius: (j['photoRadius'] as num?)?.toInt() ?? 250,
         userAdded: j['userAdded'] as bool? ?? false,
         notes: j['notes'] as String? ?? '',
@@ -167,6 +170,19 @@ class Spot {
       };
 }
 
-/// Rough split of the metroplex: west of Grand Prairie counts as Fort Worth.
-String regionFor(double longitude) =>
-    longitude < -97.05 ? 'Fort Worth' : 'Dallas';
+/// The area of the metroplex whose center is nearest to a point.
+String regionFor(double latitude, double longitude) {
+  var best = 'Dallas';
+  var bestDist = double.infinity;
+  for (final r in AppConfig.regions) {
+    if (r.name == AppConfig.allDfw.name) continue;
+    final dLat = r.center.latitude - latitude;
+    final dLng = r.center.longitude - longitude;
+    final dist = dLat * dLat + dLng * dLng;
+    if (dist < bestDist) {
+      bestDist = dist;
+      best = r.name;
+    }
+  }
+  return best;
+}

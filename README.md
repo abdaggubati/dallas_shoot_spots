@@ -5,7 +5,7 @@ locations around Dallas and Fort Worth.
 
 ## What's in version 0.1
 
-- **Map and list** of 28 starter spots across Dallas and Fort Worth, filterable by Portraits, Skyline,
+- **Map and list** of 45 starter spots across Dallas, Fort Worth and the DFW suburbs, filterable by Portraits, Skyline,
   Urban and Video, with search.
 - **Light times** for each spot and the next 7 days: blue hour, golden hour,
   sunrise and sunset. Calculated on the device, so it works offline.
@@ -110,6 +110,10 @@ These matter because the app is meant to be public:
 - Fort Worth film permits (Stockyards, Downtown, Panther Island): https://fortworth.com/film/film-permits
 
 ## Sample photos
+
+On wide screens the spot page is split 70/30: details on the left, all photo
+thumbnails on the right. Phones show a thumbnail strip on top. Tap any
+thumbnail to open it full screen (close button, arrows, zoom, Esc to close).
 
 Each spot shows nearby photos from Wikimedia Commons, found by location
 (`lib/services/photo_service.dart`). They are free to use with credit, so the
