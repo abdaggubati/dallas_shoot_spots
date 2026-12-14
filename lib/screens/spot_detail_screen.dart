@@ -7,6 +7,7 @@ import '../models/spot.dart';
 import '../services/sun_times.dart';
 import '../services/weather_service.dart';
 import '../widgets/photo_gallery.dart';
+import '../widgets/spot_filter_bar.dart' show viewIcon;
 import '../widgets/type_filter_bar.dart';
 
 class SpotDetailScreen extends StatefulWidget {
@@ -76,6 +77,17 @@ class _SpotDetailScreenState extends State<SpotDetailScreen> {
             spacing: 8,
             runSpacing: 4,
             children: [
+              if (spot.park)
+                const Chip(
+                    avatar: Icon(Icons.park_outlined, size: 18),
+                    label: Text('Park')),
+              for (final f in spot.features)
+                Chip(
+                  avatar: Icon(viewIcon(f), size: 18),
+                  label: Text(f.label),
+                  backgroundColor:
+                      Theme.of(context).colorScheme.tertiaryContainer,
+                ),
               for (final t in spot.types)
                 Chip(avatar: Icon(iconFor(t), size: 18), label: Text(t.label)),
             ],

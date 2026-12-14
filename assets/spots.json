@@ -30,7 +30,13 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "features": [
+    "skylineView",
+    "sunset",
+    "water"
+   ],
+   "park": false
   },
   {
    "id": "ronald-kirk",
@@ -60,7 +66,13 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "features": [
+    "skylineView",
+    "sunset",
+    "water"
+   ],
+   "park": false
   },
   {
    "id": "reunion-tower",
@@ -89,7 +101,13 @@
     "status": "authorization",
     "note": "Downtown Class B airspace; LAANC authorization required, and you need the property owner's OK to launch here."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "features": [
+    "skylineView",
+    "sunset",
+    "sunrise"
+   ],
+   "park": false
   },
   {
    "id": "dealey-plaza",
@@ -118,7 +136,9 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "features": [],
+   "park": false
   },
   {
    "id": "pioneer-plaza",
@@ -148,7 +168,9 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "features": [],
+   "park": false
   },
   {
    "id": "klyde-warren",
@@ -178,7 +200,11 @@
     "status": "permit",
     "note": "Park rules say drones need a Part 107 operator and a park permit, on top of FAA LAANC authorization for the Class B airspace."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "features": [
+    "skylineView"
+   ],
+   "park": true
   },
   {
    "id": "arts-district",
@@ -208,7 +234,9 @@
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
    "region": "Dallas",
-   "photoRadius": 350
+   "photoRadius": 350,
+   "features": [],
+   "park": false
   },
   {
    "id": "deep-ellum",
@@ -239,7 +267,9 @@
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
    "region": "Dallas",
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [],
+   "park": false
   },
   {
    "id": "bishop-arts",
@@ -269,7 +299,9 @@
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
    "region": "Dallas",
-   "photoRadius": 350
+   "photoRadius": 350,
+   "features": [],
+   "park": false
   },
   {
    "id": "arboretum",
@@ -299,7 +331,12 @@
     "note": "Private garden: no drone flights without the Arboretum's written approval, plus FAA LAANC authorization."
    },
    "region": "Dallas",
-   "photoRadius": 600
+   "photoRadius": 600,
+   "features": [
+    "flowers",
+    "water"
+   ],
+   "park": true
   },
   {
    "id": "white-rock-sunset-bay",
@@ -330,7 +367,12 @@
     "note": "City park: launching or landing a drone needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
    },
    "region": "Dallas",
-   "photoRadius": 500
+   "photoRadius": 500,
+   "features": [
+    "water",
+    "sunset"
+   ],
+   "park": true
   },
   {
    "id": "flagpole-hill",
@@ -360,7 +402,12 @@
     "note": "City park: drone launch needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
    },
    "region": "Dallas",
-   "photoRadius": 500
+   "photoRadius": 500,
+   "features": [
+    "sunrise",
+    "flowers"
+   ],
+   "park": true
   },
   {
    "id": "katy-trail",
@@ -390,7 +437,9 @@
     "note": "Close to Dallas Love Field approach paths. Class B from the ground up; LAANC ceilings here are very low or zero. Plan ground shots instead."
    },
    "region": "Dallas",
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [],
+   "park": true
   },
   {
    "id": "fair-park",
@@ -421,7 +470,11 @@
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
    "region": "Dallas",
-   "photoRadius": 600
+   "photoRadius": 600,
+   "features": [
+    "water"
+   ],
+   "park": true
   },
   {
    "id": "heritage-village",
@@ -451,7 +504,9 @@
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
    "region": "Dallas",
-   "photoRadius": 300
+   "photoRadius": 300,
+   "features": [],
+   "park": false
   },
   {
    "id": "thanksgiving-square",
@@ -480,7 +535,9 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "features": [],
+   "park": true
   },
   {
    "id": "lake-cliff",
@@ -510,7 +567,14 @@
     "note": "City park: drone launch needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
    },
    "region": "Dallas",
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [
+    "skylineView",
+    "water",
+    "flowers",
+    "sunset"
+   ],
+   "park": true
   },
   {
    "id": "cedar-ridge",
@@ -540,7 +604,11 @@
     "note": "Nature preserve: drones are not appropriate without the preserve's permission. Check airspace with a LAANC app too."
    },
    "region": "Dallas",
-   "photoRadius": 800
+   "photoRadius": 800,
+   "features": [
+    "sunset"
+   ],
+   "park": true
   },
   {
    "id": "farmers-market",
@@ -569,7 +637,9 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "features": [],
+   "park": false
   },
   {
    "id": "fw-water-gardens",
@@ -599,7 +669,11 @@
     "status": "permit",
     "note": "City park: Fort Worth restricts drones in parks without a permit. Fort Worth also sits under DFW Class B and near Meacham, Alliance and NAS JRB Class D airspace, so get FAA LAANC authorization too."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "features": [
+    "water"
+   ],
+   "park": true
   },
   {
    "id": "sundance-square",
@@ -629,7 +703,9 @@
     "status": "permit",
     "note": "Private property: drone footage needs Sundance Square's advance permission, plus FAA LAANC authorization."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "features": [],
+   "park": false
   },
   {
    "id": "stockyards",
@@ -660,7 +736,9 @@
     "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
    },
    "region": "Fort Worth",
-   "photoRadius": 500
+   "photoRadius": 500,
+   "features": [],
+   "park": false
   },
   {
    "id": "fw-botanic",
@@ -690,7 +768,12 @@
     "note": "Garden grounds: no drones without the garden's written approval, plus FAA LAANC authorization."
    },
    "region": "Fort Worth",
-   "photoRadius": 600
+   "photoRadius": 600,
+   "features": [
+    "flowers",
+    "water"
+   ],
+   "park": true
   },
   {
    "id": "kimbell",
@@ -719,7 +802,9 @@
     "status": "authorization",
     "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "features": [],
+   "park": false
   },
   {
    "id": "modern-pond",
@@ -749,7 +834,12 @@
     "status": "authorization",
     "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "features": [
+    "water",
+    "sunset"
+   ],
+   "park": false
   },
   {
    "id": "trinity-park",
@@ -780,7 +870,12 @@
     "note": "City park: Fort Worth restricts drones in parks without a permit. Fort Worth also sits under DFW Class B and near Meacham, Alliance and NAS JRB Class D airspace, so get FAA LAANC authorization too."
    },
    "region": "Fort Worth",
-   "photoRadius": 500
+   "photoRadius": 500,
+   "features": [
+    "skylineView",
+    "water"
+   ],
+   "park": true
   },
   {
    "id": "magnolia-ave",
@@ -810,7 +905,9 @@
     "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
    },
    "region": "Fort Worth",
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [],
+   "park": false
   },
   {
    "id": "fw-nature-center",
@@ -840,7 +937,12 @@
     "note": "Wildlife refuge next to NAS JRB Fort Worth Class D airspace: drones disturb animals and need permits. Plan ground shots."
    },
    "region": "Fort Worth",
-   "photoRadius": 1500
+   "photoRadius": 1500,
+   "features": [
+    "water",
+    "sunrise"
+   ],
+   "park": true
   },
   {
    "id": "arbor-hills",
@@ -869,7 +971,12 @@
     "status": "permit",
     "note": "City park: check Plano's park rules before launching, plus FAA LAANC authorization for the controlled airspace."
    },
-   "photoRadius": 600
+   "photoRadius": 600,
+   "features": [
+    "sunset",
+    "flowers"
+   ],
+   "park": true
   },
   {
    "id": "downtown-plano",
@@ -898,7 +1005,9 @@
     "status": "authorization",
     "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
    },
-   "photoRadius": 350
+   "photoRadius": 350,
+   "features": [],
+   "park": false
   },
   {
    "id": "legacy-west",
@@ -927,7 +1036,9 @@
     "status": "authorization",
     "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
    },
-   "photoRadius": 350
+   "photoRadius": 350,
+   "features": [],
+   "park": false
   },
   {
    "id": "frisco-square",
@@ -956,7 +1067,9 @@
     "status": "authorization",
     "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
    },
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [],
+   "park": false
   },
   {
    "id": "mckinney-square",
@@ -986,7 +1099,9 @@
     "status": "authorization",
     "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
    },
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [],
+   "park": false
   },
   {
    "id": "denton-square",
@@ -1015,7 +1130,9 @@
     "status": "authorization",
     "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
    },
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [],
+   "park": false
   },
   {
    "id": "addison-circle",
@@ -1044,7 +1161,9 @@
     "status": "avoid",
     "note": "Very close to Addison Airport. LAANC ceilings here are very low or zero; plan ground shots."
    },
-   "photoRadius": 350
+   "photoRadius": 350,
+   "features": [],
+   "park": true
   },
   {
    "id": "las-colinas-mustangs",
@@ -1073,7 +1192,11 @@
     "status": "avoid",
     "note": "Very close to DFW Airport and Love Field approach paths. LAANC ceilings here are very low or zero; plan ground shots."
    },
-   "photoRadius": 350
+   "photoRadius": 350,
+   "features": [
+    "water"
+   ],
+   "park": false
   },
   {
    "id": "grapevine-main",
@@ -1103,7 +1226,9 @@
     "status": "avoid",
     "note": "Very close to DFW Airport. LAANC ceilings here are very low or zero; plan ground shots."
    },
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [],
+   "park": false
   },
   {
    "id": "southlake-town-square",
@@ -1132,7 +1257,9 @@
     "status": "authorization",
     "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
    },
-   "photoRadius": 350
+   "photoRadius": 350,
+   "features": [],
+   "park": false
   },
   {
    "id": "att-stadium",
@@ -1162,7 +1289,9 @@
     "status": "avoid",
     "note": "Stadium events have FAA temporary flight restrictions, and the area sits under DFW Class B. Avoid flying here."
    },
-   "photoRadius": 600
+   "photoRadius": 600,
+   "features": [],
+   "park": false
   },
   {
    "id": "river-legacy",
@@ -1192,7 +1321,11 @@
     "status": "permit",
     "note": "City park: check Arlington's park rules before launching, plus FAA LAANC authorization for the controlled airspace."
    },
-   "photoRadius": 800
+   "photoRadius": 800,
+   "features": [
+    "water"
+   ],
+   "park": true
   },
   {
    "id": "rockwall-harbor",
@@ -1222,7 +1355,12 @@
     "status": "authorization",
     "note": "Inside the DFW Class B airspace: get FAA LAANC authorization before flying, and the property owner's OK to launch."
    },
-   "photoRadius": 500
+   "photoRadius": 500,
+   "features": [
+    "water",
+    "sunset"
+   ],
+   "park": false
   },
   {
    "id": "cedar-hill-sp",
@@ -1252,7 +1390,13 @@
     "status": "permit",
     "note": "Texas state parks allow drones only for filming with a park filming permit, plus FAA authorization."
    },
-   "photoRadius": 1200
+   "photoRadius": 1200,
+   "features": [
+    "water",
+    "sunset",
+    "flowers"
+   ],
+   "park": true
   },
   {
    "id": "waxahachie-courthouse",
@@ -1281,7 +1425,9 @@
     "status": "authorization",
     "note": "South of the Dallas Class B core, but check B4UFLY or a LAANC app for this exact spot before flying."
    },
-   "photoRadius": 400
+   "photoRadius": 400,
+   "features": [],
+   "park": false
   },
   {
    "id": "ennis-bluebonnets",
@@ -1311,7 +1457,11 @@
     "status": "avoid",
     "note": "The trail organizers say drones may not be flown over private property along the trails."
    },
-   "photoRadius": 3000
+   "photoRadius": 3000,
+   "features": [
+    "flowers"
+   ],
+   "park": true
   },
   {
    "id": "granbury-square",
@@ -1341,7 +1491,429 @@
     "status": "authorization",
     "note": "Outside the DFW Class B core, but check B4UFLY or a LAANC app for this exact spot before flying."
    },
-   "photoRadius": 500
+   "photoRadius": 500,
+   "features": [],
+   "park": false
+  },
+  {
+   "id": "winfrey-point",
+   "name": "Winfrey Point",
+   "area": "White Rock Lake, Dallas",
+   "region": "Dallas",
+   "lat": 32.8184,
+   "lng": -96.723,
+   "types": [
+    "portrait",
+    "skyline",
+    "video"
+   ],
+   "features": [
+    "skylineView",
+    "sunset",
+    "water",
+    "flowers"
+   ],
+   "park": true,
+   "bestTime": "Sunset over the lake, with downtown on the horizon",
+   "tips": [
+    "Hilltop above White Rock Lake with the downtown skyline across the water.",
+    "Restored blackland prairie: tall grass and spring wildflowers for portraits.",
+    "Park in the upper lot by the white building off E Lawther Dr."
+   ],
+   "parking": "Free lot at the top of the hill.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
+   },
+   "photoRadius": 600
+  },
+  {
+   "id": "trinity-overlook",
+   "name": "Trinity Overlook Park",
+   "area": "West Dallas / Trinity River",
+   "region": "Dallas",
+   "lat": 32.7766,
+   "lng": -96.8164,
+   "types": [
+    "skyline",
+    "portrait",
+    "video"
+   ],
+   "features": [
+    "skylineView",
+    "sunrise",
+    "sunset",
+    "water"
+   ],
+   "park": true,
+   "bestTime": "Sunrise behind the skyline, or sunset lighting up the towers",
+   "tips": [
+    "Pocket park facing the Margaret Hunt Hill Bridge and the full downtown skyline.",
+    "Sunrise silhouettes the skyline; at sunset the buildings glow.",
+    "The grass by the levee trail gets muddy after rain."
+   ],
+   "parking": "Street parking on W Commerce St.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
+   },
+   "photoRadius": 400
+  },
+  {
+   "id": "reverchon-park",
+   "name": "Reverchon Park",
+   "area": "Uptown / Oak Lawn, Dallas",
+   "region": "Dallas",
+   "lat": 32.8015,
+   "lng": -96.812,
+   "types": [
+    "portrait",
+    "skyline"
+   ],
+   "features": [
+    "skylineView"
+   ],
+   "park": true,
+   "bestTime": "Late afternoon; skyline glimpses through the trees",
+   "tips": [
+    "41 acres of trees, stone stairways and an old stone amphitheater.",
+    "Turtle Creek runs through it; the trail connects to the Katy Trail.",
+    "Skyline peeks above the treeline from the open fields."
+   ],
+   "parking": "Lot off Maple Ave.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
+   },
+   "photoRadius": 400
+  },
+  {
+   "id": "lee-park",
+   "name": "Lee Park & Arlington Hall",
+   "area": "Turtle Creek, Dallas",
+   "region": "Dallas",
+   "lat": 32.8071,
+   "lng": -96.8065,
+   "types": [
+    "portrait"
+   ],
+   "features": [
+    "water",
+    "flowers"
+   ],
+   "park": true,
+   "bestTime": "Spring azaleas; soft morning light along Turtle Creek",
+   "tips": [
+    "Columned Arlington Hall, creek-side lawns and big shade trees.",
+    "Spring azaleas make classic engagement backdrops.",
+    "Arlington Hall is a rental venue; don't block private events."
+   ],
+   "parking": "Small lots and street parking on Turtle Creek Blvd.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
+   },
+   "photoRadius": 350
+  },
+  {
+   "id": "main-street-garden",
+   "name": "Main Street Garden",
+   "area": "Downtown Dallas",
+   "region": "Dallas",
+   "lat": 32.7815,
+   "lng": -96.796,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "features": [
+    "skylineView"
+   ],
+   "park": true,
+   "bestTime": "Golden hour when the towers reflect warm light",
+   "tips": [
+    "Green lawn surrounded by downtown towers and the old marble library.",
+    "Easy, quick urban-park portraits.",
+    "Busy at lunchtime on weekdays."
+   ],
+   "parking": "Metered street parking and garages.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
+   },
+   "photoRadius": 250
+  },
+  {
+   "id": "fb-rose-gardens",
+   "name": "Rose Gardens of Farmers Branch",
+   "area": "Farmers Branch",
+   "region": "North DFW",
+   "lat": 32.9244,
+   "lng": -96.8913,
+   "types": [
+    "portrait"
+   ],
+   "features": [
+    "flowers",
+    "water"
+   ],
+   "park": true,
+   "bestTime": "April\u2013May and October rose peaks; morning light",
+   "tips": [
+    "Themed rose gardens with paths, arbors and a pond.",
+    "Great for family and engagement portraits.",
+    "Pin is approximate; check the exact entrance on arrival."
+   ],
+   "parking": "Free lot.",
+   "access": "Free, public garden",
+   "permit": {
+    "personal": "Casual personal photos are generally fine.",
+    "commercial": "Most DFW cities require a permit for professional or paid photo sessions in city parks. Check with Farmers Branch Parks & Recreation before booking a client shoot."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Inside DFW Class B airspace: get FAA LAANC authorization and the city's OK to launch."
+   },
+   "photoRadius": 400
+  },
+  {
+   "id": "tandy-hills",
+   "name": "Tandy Hills Natural Area",
+   "area": "East Fort Worth",
+   "region": "Fort Worth",
+   "lat": 32.748,
+   "lng": -97.2738,
+   "types": [
+    "portrait",
+    "skyline",
+    "video"
+   ],
+   "features": [
+    "skylineView",
+    "sunset",
+    "flowers"
+   ],
+   "park": true,
+   "bestTime": "Spring wildflowers at sunset, with downtown Fort Worth on the horizon",
+   "tips": [
+    "Native prairie hills with sweeping views west to downtown Fort Worth.",
+    "Spring wildflower displays are among the best in the Metroplex.",
+    "Steep, rocky trails get muddy after rain; wear good shoes."
+   ],
+   "parking": "Small lot at the main entrance on View St.",
+   "access": "Free, protected natural area",
+   "permit": {
+    "personal": "Casual and unobtrusive nature photography is fine. Stay on trails and don't pick or trample wildflowers.",
+    "commercial": "Paid shoots, and staged portraits with props, lighting or setups, need a Fort Worth Parks photography permit (817-392-5700). Fines can reach $500.",
+    "url": "https://www.fortworthtexas.gov/departments/parks/services/park-reservation/photo-permits"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Fort Worth restricts drones in city parks without a permit, and the area is controlled airspace: get FAA LAANC authorization too."
+   },
+   "photoRadius": 800
+  },
+  {
+   "id": "eagle-mountain-park",
+   "name": "Eagle Mountain Park",
+   "area": "Eagle Mountain Lake, NW Tarrant County",
+   "region": "Fort Worth",
+   "lat": 32.877,
+   "lng": -97.471,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "features": [
+    "water",
+    "sunset"
+   ],
+   "park": true,
+   "bestTime": "Sunset from the Overlook Trail",
+   "tips": [
+    "Lakeside cliffs and prairie trails on Eagle Mountain Lake.",
+    "The Overlook Trail is a short walk from the lot and faces the sunset.",
+    "Pin is approximate; check the exact entrance on arrival."
+   ],
+   "parking": "Free lot at the trailhead.",
+   "access": "Free nature park",
+   "permit": {
+    "personal": "Personal photos are fine; an entrance or parking fee may apply.",
+    "commercial": "Lake park run by Tarrant Regional Water District: ask the park office before any paid or staged shoot."
+   },
+   "drone": {
+    "status": "unknown",
+    "note": "Check B4UFLY or a LAANC app for this exact spot, and ask the park operator before launching."
+   },
+   "photoRadius": 1500
+  },
+  {
+   "id": "murrell-park",
+   "name": "Murrell Park (Grapevine Lake)",
+   "area": "Flower Mound",
+   "region": "North DFW",
+   "lat": 32.993,
+   "lng": -97.095,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "features": [
+    "water",
+    "sunrise",
+    "sunset"
+   ],
+   "park": true,
+   "bestTime": "Sunrise on the east side; fog on the lake on cool mornings",
+   "tips": [
+    "Red, rocky shores unique in the Metroplex.",
+    "The lake runs east-west, so you get both sunrise and sunset over water.",
+    "Deer graze near the roads early and late; drive slowly.",
+    "Pin is approximate; check the exact entrance on arrival."
+   ],
+   "parking": "Lots inside the park.",
+   "access": "Corps of Engineers lake park",
+   "permit": {
+    "personal": "Personal photos are fine; an entrance or parking fee may apply.",
+    "commercial": "Lake park run by the U.S. Army Corps of Engineers: ask the park office before any paid or staged shoot."
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Corps of Engineers land near DFW Airport's Class B airspace: get the park's permission and FAA LAANC authorization before flying."
+   },
+   "photoRadius": 1500
+  },
+  {
+   "id": "rockledge-park",
+   "name": "Rockledge Park (Grapevine Lake)",
+   "area": "Grapevine",
+   "region": "Mid-Cities",
+   "lat": 32.968,
+   "lng": -97.064,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "features": [
+    "water",
+    "sunset"
+   ],
+   "park": true,
+   "bestTime": "Golden hour on the shoreline rocks",
+   "tips": [
+    "Rocky shoreline for dramatic portraits by the water.",
+    "Entrance fee; worth it for the rocks.",
+    "Pin is approximate; check the exact entrance on arrival."
+   ],
+   "parking": "Lots inside the park (fee).",
+   "access": "Lake park (entrance fee)",
+   "permit": {
+    "personal": "Personal photos are fine; an entrance or parking fee may apply.",
+    "commercial": "Lake park run by the park operator: ask the park office before any paid or staged shoot."
+   },
+   "drone": {
+    "status": "avoid",
+    "note": "Very close to DFW Airport. LAANC ceilings here are very low or zero; plan ground shots."
+   },
+   "photoRadius": 1200
+  },
+  {
+   "id": "lynn-creek-park",
+   "name": "Lynn Creek Park (Joe Pool Lake)",
+   "area": "Grand Prairie",
+   "region": "Mid-Cities",
+   "lat": 32.639,
+   "lng": -97.046,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "features": [
+    "water",
+    "sunset"
+   ],
+   "park": true,
+   "bestTime": "Sunset over Joe Pool Lake",
+   "tips": [
+    "Sandy beach and open water: one of the best sunset spots in southern DFW.",
+    "Marinas nearby add boats to the scene.",
+    "Pin is approximate; check the exact entrance on arrival."
+   ],
+   "parking": "Lots inside the park (entry fee in season).",
+   "access": "City lake park",
+   "permit": {
+    "personal": "Casual personal photos are generally fine.",
+    "commercial": "Most DFW cities require a permit for professional or paid photo sessions in city parks. Check with Grand Prairie Parks & Recreation before booking a client shoot."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Check B4UFLY or a LAANC app for this exact spot before flying, and follow park rules."
+   },
+   "photoRadius": 1500
+  },
+  {
+   "id": "lakeside-park-rowlett",
+   "name": "Lakeside Park (Lake Ray Hubbard)",
+   "area": "Rowlett",
+   "region": "East DFW",
+   "lat": 32.9035,
+   "lng": -96.547,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "features": [
+    "water",
+    "sunrise"
+   ],
+   "park": true,
+   "bestTime": "Sunrise over Lake Ray Hubbard",
+   "tips": [
+    "West-shore park: the sun comes up over the lake.",
+    "Lakeshore paths and open lawns for portraits.",
+    "Pin is approximate; check the exact entrance on arrival."
+   ],
+   "parking": "Free lot.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Casual personal photos are generally fine.",
+    "commercial": "Most DFW cities require a permit for professional or paid photo sessions in city parks. Check with Rowlett Parks & Recreation before booking a client shoot."
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Check B4UFLY or a LAANC app for this exact spot, and the city's park rules, before flying."
+   },
+   "photoRadius": 800
   }
  ]
 }

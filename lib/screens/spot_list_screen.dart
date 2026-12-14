@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../main.dart';
 import '../models/spot.dart';
+import '../widgets/spot_filter_bar.dart';
 import '../widgets/type_filter_bar.dart';
 import 'spot_detail_screen.dart';
 
@@ -20,7 +21,7 @@ class SpotListScreen extends StatefulWidget {
 }
 
 class _SpotListScreenState extends State<SpotListScreen> {
-  Set<ShootType> _filter = {};
+  SpotFilter _filter = const SpotFilter();
   String _query = '';
 
   @override
@@ -28,7 +29,7 @@ class _SpotListScreenState extends State<SpotListScreen> {
     final store = StoreScope.of(context);
     final q = _query.toLowerCase();
     final spots = widget.spots
-        .where((s) => matchesFilter(s, _filter))
+        .where((s) => _filter.matches(s))
         .where((s) =>
             q.isEmpty ||
             s.name.toLowerCase().contains(q) ||
@@ -50,8 +51,8 @@ class _SpotListScreenState extends State<SpotListScreen> {
             onChanged: (v) => setState(() => _query = v),
           ),
         ),
-        TypeFilterBar(
-          selected: _filter,
+        SpotFilterBar(
+          filter: _filter,
           onChanged: (f) => setState(() => _filter = f),
         ),
         Expanded(
@@ -73,17 +74,27 @@ class _SpotListScreenState extends State<SpotListScreen> {
                       leading: CircleAvatar(
                         child: Icon(s.userAdded
                             ? Icons.push_pin
+                            : s.park
+                            ? Icons.park
                             : (s.types.isEmpty
                                 ? Icons.camera_alt
                                 : iconFor(s.types.first))),
                       ),
                       title: Text(s.name),
                       subtitle: Text(
-                        [s.area, s.types.map((t) => t.label).join(' · ')]
+                        [
+                          s.area,
+                          [
+                            ...s.features.map((f) => f.label),
+                            if (s.features.isEmpty)
+                              ...s.types.map((t) => t.label),
+                          ].join(' · ')
+                        ]
                             .where((x) => x.isNotEmpty)
                             .join('\n'),
                       ),
-                      isThreeLine: s.area.isNotEmpty && s.types.isNotEmpty,
+                      isThreeLine: s.area.isNotEmpty &&
+                          (s.types.isNotEmpty || s.features.isNotEmpty),
                       trailing: IconButton(
                         tooltip: fav ? 'Remove from saved' : 'Save',
                         icon: Icon(fav ? Icons.favorite : Icons.favorite_border,

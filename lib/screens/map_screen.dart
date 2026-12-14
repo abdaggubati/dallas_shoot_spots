@@ -5,7 +5,7 @@ import '../config.dart';
 import '../main.dart';
 import '../models/spot.dart';
 import '../widgets/photo_carousel.dart';
-import '../widgets/type_filter_bar.dart';
+import '../widgets/spot_filter_bar.dart';
 import 'add_spot_screen.dart';
 import 'spot_detail_screen.dart';
 
@@ -18,7 +18,7 @@ class MapScreen extends StatefulWidget {
 
 class _MapScreenState extends State<MapScreen> {
   final _map = MapController();
-  Set<ShootType> _filter = {};
+  SpotFilter _filter = const SpotFilter();
   Region? _shownRegion;
 
   @override
@@ -31,7 +31,7 @@ class _MapScreenState extends State<MapScreen> {
   Widget build(BuildContext context) {
     final store = StoreScope.of(context);
     final spots =
-        store.visible.where((s) => matchesFilter(s, _filter)).toList();
+        store.visible.where((s) => _filter.matches(s)).toList();
 
     // Recenter the map when the user switches area.
     final region = store.region;
@@ -44,8 +44,8 @@ class _MapScreenState extends State<MapScreen> {
 
     return Column(
       children: [
-        TypeFilterBar(
-          selected: _filter,
+        SpotFilterBar(
+          filter: _filter,
           onChanged: (f) => setState(() => _filter = f),
         ),
         Expanded(
@@ -75,7 +75,9 @@ class _MapScreenState extends State<MapScreen> {
                       child: GestureDetector(
                         onTap: () => _preview(context, s),
                         child: Icon(
-                          s.userAdded ? Icons.push_pin : Icons.camera_alt,
+                          s.userAdded
+                              ? Icons.push_pin
+                              : (s.park ? Icons.park : Icons.camera_alt),
                           size: 34,
                           color: store.isFavorite(s.id)
                               ? Colors.redAccent

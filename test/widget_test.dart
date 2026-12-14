@@ -11,7 +11,7 @@ void main() {
         .map((e) => Spot.fromJson((e as Map).cast<String, dynamic>()))
         .toList();
 
-    expect(list.length, greaterThanOrEqualTo(40));
+    expect(list.length, greaterThanOrEqualTo(55));
     expect(list.map((s) => s.id).toSet().length, list.length,
         reason: 'spot ids must be unique');
 
@@ -26,6 +26,8 @@ void main() {
       expect(again.name, s.name);
       expect(again.types, s.types);
       expect(again.drone.status, s.drone.status);
+      expect(again.features, s.features, reason: s.name);
+      expect(again.park, s.park, reason: s.name);
     }
   });
 }

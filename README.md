@@ -5,7 +5,7 @@ locations around Dallas and Fort Worth.
 
 ## What's in version 0.1
 
-- **Map and list** of 45 starter spots across Dallas, Fort Worth and the DFW suburbs, filterable by Portraits, Skyline,
+- **Map and list** of 57 starter spots (30 parks and gardens) across Dallas, Fort Worth and the DFW suburbs. Filter by park, by view (skyline, sunrise, sunset, lake, wildflowers) and by shoot type, filterable by Portraits, Skyline,
   Urban and Video, with search.
 - **Light times** for each spot and the next 7 days: blue hour, golden hour,
   sunrise and sunset. Calculated on the device, so it works offline.

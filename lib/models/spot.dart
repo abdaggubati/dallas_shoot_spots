@@ -21,6 +21,27 @@ enum ShootType {
   }
 }
 
+/// What you can see from a spot (used for the "Park views" filters).
+enum ViewFeature {
+  skylineView('skylineView', 'Skyline view', 'city skyline'),
+  sunrise('sunrise', 'Sunrise', 'sunrise'),
+  sunset('sunset', 'Sunset', 'sunset'),
+  water('water', 'Lake / water', 'lake or water'),
+  flowers('flowers', 'Wildflowers', 'flowers');
+
+  const ViewFeature(this.key, this.label, this.phrase);
+  final String key;
+  final String label;
+  final String phrase;
+
+  static ViewFeature? fromKey(String key) {
+    for (final f in ViewFeature.values) {
+      if (f.key == key) return f;
+    }
+    return null;
+  }
+}
+
 /// Drone situation at a spot.
 enum DroneStatus {
   authorization('authorization', 'FAA authorization needed'),
@@ -93,6 +114,8 @@ class Spot {
     required this.drone,
     this.region = 'Dallas',
     this.photoRadius = 250,
+    this.features = const {},
+    this.park = false,
     this.userAdded = false,
     this.notes = '',
   });
@@ -103,6 +126,12 @@ class Spot {
   /// How far around the pin to look for sample photos, in meters.
   /// Bigger for large parks and gardens.
   final int photoRadius;
+
+  /// Views from this spot: skyline, sunrise, sunset, water, flowers.
+  final Set<ViewFeature> features;
+
+  /// True for parks, gardens and nature areas.
+  final bool park;
 
   final String id;
   final String name;
@@ -146,6 +175,11 @@ class Spot {
             regionFor(
                 (j['lat'] as num).toDouble(), (j['lng'] as num).toDouble()),
         photoRadius: (j['photoRadius'] as num?)?.toInt() ?? 250,
+        features: ((j['features'] as List?) ?? const [])
+            .map((e) => ViewFeature.fromKey(e as String))
+            .whereType<ViewFeature>()
+            .toSet(),
+        park: j['park'] as bool? ?? false,
         userAdded: j['userAdded'] as bool? ?? false,
         notes: j['notes'] as String? ?? '',
       );
@@ -165,6 +199,8 @@ class Spot {
         'drone': drone.toJson(),
         'region': region,
         'photoRadius': photoRadius,
+        'features': features.map((f) => f.key).toList(),
+        'park': park,
         'userAdded': userAdded,
         'notes': notes,
       };
