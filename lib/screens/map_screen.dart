@@ -3,6 +3,7 @@ import 'package:flutter_map/flutter_map.dart';
 
 import '../config.dart';
 import '../main.dart';
+import '../services/spot_store.dart';
 import '../models/spot.dart';
 import '../widgets/photo_carousel.dart';
 import '../widgets/spot_filter_bar.dart';
@@ -19,7 +20,7 @@ class MapScreen extends StatefulWidget {
 class _MapScreenState extends State<MapScreen> {
   final _map = MapController();
   SpotFilter _filter = const SpotFilter();
-  Region? _shownRegion;
+  String? _shownCity;
 
   @override
   void dispose() {
@@ -33,13 +34,25 @@ class _MapScreenState extends State<MapScreen> {
     final spots =
         store.visible.where((s) => _filter.matches(s)).toList();
 
-    // Recenter the map when the user switches area.
-    final region = store.region;
-    if (_shownRegion != null && _shownRegion!.name != region.name) {
-      WidgetsBinding.instance.addPostFrameCallback(
-          (_) => _map.move(region.center, region.zoom));
+    // Zoom the map to the chosen city (or back out to all of DFW).
+    final city = store.city;
+    if (_shownCity != null && _shownCity != city) {
+      final points = store.visible.map((s) => s.location).toList();
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (city == SpotStore.allAreas || points.isEmpty) {
+          _map.move(AppConfig.allDfw.center, AppConfig.allDfw.zoom);
+        } else if (points.length == 1) {
+          _map.move(points.first, 14);
+        } else {
+          _map.fitCamera(CameraFit.bounds(
+            bounds: LatLngBounds.fromPoints(points),
+            padding: const EdgeInsets.all(48),
+            maxZoom: 14,
+          ));
+        }
+      });
     }
-    _shownRegion = region;
+    _shownCity = city;
     final scheme = Theme.of(context).colorScheme;
 
     return Column(
@@ -52,8 +65,8 @@ class _MapScreenState extends State<MapScreen> {
           child: FlutterMap(
             mapController: _map,
             options: MapOptions(
-              initialCenter: region.center,
-              initialZoom: region.zoom,
+              initialCenter: AppConfig.allDfw.center,
+              initialZoom: AppConfig.allDfw.zoom,
               onLongPress: (tapPosition, point) => Navigator.of(context).push(
                 MaterialPageRoute(
                   builder: (_) => AddSpotScreen(initialLocation: point),

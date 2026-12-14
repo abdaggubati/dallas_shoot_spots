@@ -113,6 +113,7 @@ class Spot {
     required this.permit,
     required this.drone,
     this.region = 'Dallas',
+    this.city = 'Dallas',
     this.photoRadius = 250,
     this.features = const {},
     this.park = false,
@@ -120,8 +121,11 @@ class Spot {
     this.notes = '',
   });
 
-  /// 'Dallas' or 'Fort Worth'.
+  /// Broad part of the metroplex (kept for older data).
   final String region;
+
+  /// City or suburb name, used by the area menu (e.g. 'Plano').
+  final String city;
 
   /// How far around the pin to look for sample photos, in meters.
   /// Bigger for large parks and gardens.
@@ -174,6 +178,7 @@ class Spot {
         region: j['region'] as String? ??
             regionFor(
                 (j['lat'] as num).toDouble(), (j['lng'] as num).toDouble()),
+        city: j['city'] as String? ?? j['region'] as String? ?? 'Dallas',
         photoRadius: (j['photoRadius'] as num?)?.toInt() ?? 250,
         features: ((j['features'] as List?) ?? const [])
             .map((e) => ViewFeature.fromKey(e as String))
@@ -198,6 +203,7 @@ class Spot {
         'permit': permit.toJson(),
         'drone': drone.toJson(),
         'region': region,
+        'city': city,
         'photoRadius': photoRadius,
         'features': features.map((f) => f.key).toList(),
         'park': park,

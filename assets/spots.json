@@ -36,7 +36,8 @@
     "sunset",
     "water"
    ],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "ronald-kirk",
@@ -72,7 +73,8 @@
     "sunset",
     "water"
    ],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "reunion-tower",
@@ -107,7 +109,8 @@
     "sunset",
     "sunrise"
    ],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "dealey-plaza",
@@ -138,7 +141,8 @@
    },
    "region": "Dallas",
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "pioneer-plaza",
@@ -170,7 +174,8 @@
    },
    "region": "Dallas",
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "klyde-warren",
@@ -204,7 +209,8 @@
    "features": [
     "skylineView"
    ],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "arts-district",
@@ -236,7 +242,8 @@
    "region": "Dallas",
    "photoRadius": 350,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "deep-ellum",
@@ -269,7 +276,8 @@
    "region": "Dallas",
    "photoRadius": 400,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "bishop-arts",
@@ -301,7 +309,8 @@
    "region": "Dallas",
    "photoRadius": 350,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "arboretum",
@@ -336,7 +345,8 @@
     "flowers",
     "water"
    ],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "white-rock-sunset-bay",
@@ -372,7 +382,8 @@
     "water",
     "sunset"
    ],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "flagpole-hill",
@@ -407,7 +418,8 @@
     "sunrise",
     "flowers"
    ],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "katy-trail",
@@ -439,7 +451,8 @@
    "region": "Dallas",
    "photoRadius": 400,
    "features": [],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "fair-park",
@@ -474,7 +487,8 @@
    "features": [
     "water"
    ],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "heritage-village",
@@ -506,7 +520,8 @@
    "region": "Dallas",
    "photoRadius": 300,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "thanksgiving-square",
@@ -537,7 +552,8 @@
    },
    "region": "Dallas",
    "features": [],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "lake-cliff",
@@ -574,7 +590,8 @@
     "flowers",
     "sunset"
    ],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "cedar-ridge",
@@ -608,7 +625,8 @@
    "features": [
     "sunset"
    ],
-   "park": true
+   "park": true,
+   "city": "Dallas"
   },
   {
    "id": "farmers-market",
@@ -639,7 +657,8 @@
    },
    "region": "Dallas",
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Dallas"
   },
   {
    "id": "fw-water-gardens",
@@ -673,7 +692,8 @@
    "features": [
     "water"
    ],
-   "park": true
+   "park": true,
+   "city": "Fort Worth"
   },
   {
    "id": "sundance-square",
@@ -705,7 +725,8 @@
    },
    "region": "Fort Worth",
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Fort Worth"
   },
   {
    "id": "stockyards",
@@ -738,7 +759,8 @@
    "region": "Fort Worth",
    "photoRadius": 500,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Fort Worth"
   },
   {
    "id": "fw-botanic",
@@ -773,7 +795,8 @@
     "flowers",
     "water"
    ],
-   "park": true
+   "park": true,
+   "city": "Fort Worth"
   },
   {
    "id": "kimbell",
@@ -804,7 +827,8 @@
    },
    "region": "Fort Worth",
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Fort Worth"
   },
   {
    "id": "modern-pond",
@@ -839,7 +863,8 @@
     "water",
     "sunset"
    ],
-   "park": false
+   "park": false,
+   "city": "Fort Worth"
   },
   {
    "id": "trinity-park",
@@ -875,7 +900,8 @@
     "skylineView",
     "water"
    ],
-   "park": true
+   "park": true,
+   "city": "Fort Worth"
   },
   {
    "id": "magnolia-ave",
@@ -907,7 +933,8 @@
    "region": "Fort Worth",
    "photoRadius": 400,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Fort Worth"
   },
   {
    "id": "fw-nature-center",
@@ -942,7 +969,8 @@
     "water",
     "sunrise"
    ],
-   "park": true
+   "park": true,
+   "city": "Fort Worth"
   },
   {
    "id": "arbor-hills",
@@ -976,7 +1004,8 @@
     "sunset",
     "flowers"
    ],
-   "park": true
+   "park": true,
+   "city": "Plano"
   },
   {
    "id": "downtown-plano",
@@ -1007,7 +1036,8 @@
    },
    "photoRadius": 350,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Plano"
   },
   {
    "id": "legacy-west",
@@ -1038,7 +1068,8 @@
    },
    "photoRadius": 350,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Plano"
   },
   {
    "id": "frisco-square",
@@ -1069,7 +1100,8 @@
    },
    "photoRadius": 400,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Frisco"
   },
   {
    "id": "mckinney-square",
@@ -1101,7 +1133,8 @@
    },
    "photoRadius": 400,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "McKinney"
   },
   {
    "id": "denton-square",
@@ -1132,7 +1165,8 @@
    },
    "photoRadius": 400,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Denton"
   },
   {
    "id": "addison-circle",
@@ -1163,7 +1197,8 @@
    },
    "photoRadius": 350,
    "features": [],
-   "park": true
+   "park": true,
+   "city": "Addison"
   },
   {
    "id": "las-colinas-mustangs",
@@ -1196,7 +1231,8 @@
    "features": [
     "water"
    ],
-   "park": false
+   "park": false,
+   "city": "Irving"
   },
   {
    "id": "grapevine-main",
@@ -1228,7 +1264,8 @@
    },
    "photoRadius": 400,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Grapevine"
   },
   {
    "id": "southlake-town-square",
@@ -1259,7 +1296,8 @@
    },
    "photoRadius": 350,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Southlake"
   },
   {
    "id": "att-stadium",
@@ -1291,7 +1329,8 @@
    },
    "photoRadius": 600,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Arlington"
   },
   {
    "id": "river-legacy",
@@ -1325,7 +1364,8 @@
    "features": [
     "water"
    ],
-   "park": true
+   "park": true,
+   "city": "Arlington"
   },
   {
    "id": "rockwall-harbor",
@@ -1360,7 +1400,8 @@
     "water",
     "sunset"
    ],
-   "park": false
+   "park": false,
+   "city": "Rockwall"
   },
   {
    "id": "cedar-hill-sp",
@@ -1396,7 +1437,8 @@
     "sunset",
     "flowers"
    ],
-   "park": true
+   "park": true,
+   "city": "Cedar Hill"
   },
   {
    "id": "waxahachie-courthouse",
@@ -1427,7 +1469,8 @@
    },
    "photoRadius": 400,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Waxahachie"
   },
   {
    "id": "ennis-bluebonnets",
@@ -1461,7 +1504,8 @@
    "features": [
     "flowers"
    ],
-   "park": true
+   "park": true,
+   "city": "Ennis"
   },
   {
    "id": "granbury-square",
@@ -1493,7 +1537,8 @@
    },
    "photoRadius": 500,
    "features": [],
-   "park": false
+   "park": false,
+   "city": "Granbury"
   },
   {
    "id": "winfrey-point",
@@ -1531,7 +1576,8 @@
     "status": "permit",
     "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
    },
-   "photoRadius": 600
+   "photoRadius": 600,
+   "city": "Dallas"
   },
   {
    "id": "trinity-overlook",
@@ -1569,7 +1615,8 @@
     "status": "permit",
     "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
    },
-   "photoRadius": 400
+   "photoRadius": 400,
+   "city": "Dallas"
   },
   {
    "id": "reverchon-park",
@@ -1603,7 +1650,8 @@
     "status": "permit",
     "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
    },
-   "photoRadius": 400
+   "photoRadius": 400,
+   "city": "Dallas"
   },
   {
    "id": "lee-park",
@@ -1637,7 +1685,8 @@
     "status": "permit",
     "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
    },
-   "photoRadius": 350
+   "photoRadius": 350,
+   "city": "Dallas"
   },
   {
    "id": "main-street-garden",
@@ -1671,7 +1720,8 @@
     "status": "permit",
     "note": "Dallas city park inside Class B airspace: launching needs a Dallas Park & Recreation permit plus FAA LAANC authorization."
    },
-   "photoRadius": 250
+   "photoRadius": 250,
+   "city": "Dallas"
   },
   {
    "id": "fb-rose-gardens",
@@ -1704,7 +1754,8 @@
     "status": "authorization",
     "note": "Inside DFW Class B airspace: get FAA LAANC authorization and the city's OK to launch."
    },
-   "photoRadius": 400
+   "photoRadius": 400,
+   "city": "Farmers Branch"
   },
   {
    "id": "tandy-hills",
@@ -1741,7 +1792,8 @@
     "status": "permit",
     "note": "Fort Worth restricts drones in city parks without a permit, and the area is controlled airspace: get FAA LAANC authorization too."
    },
-   "photoRadius": 800
+   "photoRadius": 800,
+   "city": "Fort Worth"
   },
   {
    "id": "eagle-mountain-park",
@@ -1775,7 +1827,8 @@
     "status": "unknown",
     "note": "Check B4UFLY or a LAANC app for this exact spot, and ask the park operator before launching."
    },
-   "photoRadius": 1500
+   "photoRadius": 1500,
+   "city": "Fort Worth"
   },
   {
    "id": "murrell-park",
@@ -1811,7 +1864,8 @@
     "status": "permit",
     "note": "Corps of Engineers land near DFW Airport's Class B airspace: get the park's permission and FAA LAANC authorization before flying."
    },
-   "photoRadius": 1500
+   "photoRadius": 1500,
+   "city": "Flower Mound"
   },
   {
    "id": "rockledge-park",
@@ -1845,7 +1899,8 @@
     "status": "avoid",
     "note": "Very close to DFW Airport. LAANC ceilings here are very low or zero; plan ground shots."
    },
-   "photoRadius": 1200
+   "photoRadius": 1200,
+   "city": "Grapevine"
   },
   {
    "id": "lynn-creek-park",
@@ -1879,7 +1934,8 @@
     "status": "authorization",
     "note": "Check B4UFLY or a LAANC app for this exact spot before flying, and follow park rules."
    },
-   "photoRadius": 1500
+   "photoRadius": 1500,
+   "city": "Grand Prairie"
   },
   {
    "id": "lakeside-park-rowlett",
@@ -1913,7 +1969,8 @@
     "status": "authorization",
     "note": "Check B4UFLY or a LAANC app for this exact spot, and the city's park rules, before flying."
    },
-   "photoRadius": 800
+   "photoRadius": 800,
+   "city": "Rowlett"
   }
  ]
 }

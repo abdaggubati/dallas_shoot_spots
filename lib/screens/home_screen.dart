@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../config.dart';
 import '../main.dart';
+import '../services/spot_store.dart';
 import 'add_spot_screen.dart';
 import 'map_screen.dart';
 import 'spot_list_screen.dart';
@@ -49,13 +50,32 @@ class _HomeScreenState extends State<HomeScreen> {
         title: Text(phone ? 'DFW Spots' : AppConfig.appName),
         titleSpacing: phone ? 12 : null,
         actions: [
-          PopupMenuButton<Region>(
-            tooltip: 'Choose area',
-            initialValue: store.region,
-            onSelected: (r) => store.region = r,
+          PopupMenuButton<String>(
+            tooltip: 'Choose city',
+            initialValue: store.city,
+            onSelected: (c) => store.city = c,
+            // Long list: keep it scrollable and not taller than the screen.
+            constraints: BoxConstraints(
+                maxHeight: MediaQuery.sizeOf(context).height * 0.7),
             itemBuilder: (_) => [
-              for (final r in AppConfig.regions)
-                PopupMenuItem(value: r, child: Text(r.name)),
+              PopupMenuItem(
+                value: SpotStore.allAreas,
+                child: Text('${SpotStore.allAreas} (${store.all.length})',
+                    style: const TextStyle(fontWeight: FontWeight.w600)),
+              ),
+              const PopupMenuDivider(),
+              for (final e in store.cityCounts)
+                PopupMenuItem(
+                  value: e.key,
+                  child: Row(children: [
+                    Expanded(child: Text(e.key)),
+                    Text('${e.value}',
+                        style: TextStyle(
+                            color: Theme.of(context)
+                                .colorScheme
+                                .onSurfaceVariant)),
+                  ]),
+                ),
             ],
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 8),
@@ -64,7 +84,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 const SizedBox(width: 4),
                 ConstrainedBox(
                   constraints: BoxConstraints(maxWidth: phone ? 110 : 200),
-                  child: Text(store.region.name,
+                  child: Text(store.city,
                       overflow: TextOverflow.ellipsis, maxLines: 1),
                 ),
                 const Icon(Icons.arrow_drop_down),

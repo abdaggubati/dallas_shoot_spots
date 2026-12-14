@@ -135,8 +135,10 @@ class _AddSpotScreenState extends State<AddSpotScreen> {
     if (!_form.currentState!.validate()) return;
     final region = regionFor(_point.latitude, _point.longitude);
     final fortWorth = region == 'Fort Worth';
+    final store = StoreScope.of(context);
     final spot = Spot(
       region: region,
+      city: store.cityNear(_point),
       id: 'user-${DateTime.now().millisecondsSinceEpoch}',
       name: _name.text.trim(),
       area: _area.text.trim(),
@@ -173,7 +175,7 @@ class _AddSpotScreenState extends State<AddSpotScreen> {
       userAdded: true,
       notes: _notes.text.trim(),
     );
-    await StoreScope.of(context).addUserSpot(spot);
+    await store.addUserSpot(spot);
     if (mounted) Navigator.of(context).pop();
   }
 }

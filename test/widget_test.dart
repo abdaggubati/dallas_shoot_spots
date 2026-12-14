@@ -28,6 +28,8 @@ void main() {
       expect(again.drone.status, s.drone.status);
       expect(again.features, s.features, reason: s.name);
       expect(again.park, s.park, reason: s.name);
+      expect(again.city, s.city, reason: s.name);
+      expect(s.city, isNotEmpty, reason: s.name);
     }
   });
 }

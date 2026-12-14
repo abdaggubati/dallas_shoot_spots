@@ -4,7 +4,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:shared_preferences/shared_preferences.dart';
 
-import '../config.dart';
+import 'package:latlong2/latlong.dart';
+
 import '../models/spot.dart';
 
 /// Holds all spots: the built-in list plus the user's own, and favorites.
@@ -27,16 +28,43 @@ class SpotStore extends ChangeNotifier {
 
   bool isFavorite(String id) => _favorites.contains(id);
 
-  /// Selected area of the metroplex (shared by the map and list tabs).
-  Region _region = AppConfig.allDfw;
-  Region get region => _region;
-  set region(Region r) {
-    _region = r;
+  /// Area menu value meaning "every city".
+  static const allAreas = 'All DFW';
+
+  /// Selected city (shared by the map and list tabs).
+  String _city = allAreas;
+  String get city => _city;
+  set city(String c) {
+    _city = c;
     notifyListeners();
   }
 
-  bool inRegion(Spot s) =>
-      _region.name == AppConfig.allDfw.name || s.region == _region.name;
+  bool inRegion(Spot s) => _city == allAreas || s.city == _city;
+
+  /// Cities that have spots, A–Z, with how many spots each has.
+  List<MapEntry<String, int>> get cityCounts {
+    final counts = <String, int>{};
+    for (final s in all) {
+      counts[s.city] = (counts[s.city] ?? 0) + 1;
+    }
+    return counts.entries.toList()..sort((a, b) => a.key.compareTo(b.key));
+  }
+
+  /// City of the nearest built-in spot (for spots the user adds).
+  String cityNear(LatLng p) {
+    var best = 'Dallas';
+    var bestDist = double.infinity;
+    for (final s in _builtIn) {
+      final dLat = s.location.latitude - p.latitude;
+      final dLng = s.location.longitude - p.longitude;
+      final dist = dLat * dLat + dLng * dLng;
+      if (dist < bestDist) {
+        bestDist = dist;
+        best = s.city;
+      }
+    }
+    return best;
+  }
 
   /// All spots in the selected area.
   List<Spot> get visible => all.where(inRegion).toList();
