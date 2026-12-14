@@ -207,7 +207,8 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 350
   },
   {
    "id": "deep-ellum",
@@ -237,7 +238,8 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 400
   },
   {
    "id": "bishop-arts",
@@ -266,7 +268,8 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 350
   },
   {
    "id": "arboretum",
@@ -295,7 +298,8 @@
     "status": "permit",
     "note": "Private garden: no drone flights without the Arboretum's written approval, plus FAA LAANC authorization."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 600
   },
   {
    "id": "white-rock-sunset-bay",
@@ -325,7 +329,8 @@
     "status": "permit",
     "note": "City park: launching or landing a drone needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 500
   },
   {
    "id": "flagpole-hill",
@@ -354,7 +359,8 @@
     "status": "permit",
     "note": "City park: drone launch needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 500
   },
   {
    "id": "katy-trail",
@@ -383,7 +389,8 @@
     "status": "avoid",
     "note": "Close to Dallas Love Field approach paths. Class B from the ground up; LAANC ceilings here are very low or zero. Plan ground shots instead."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 400
   },
   {
    "id": "fair-park",
@@ -413,7 +420,8 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 600
   },
   {
    "id": "heritage-village",
@@ -442,7 +450,8 @@
     "status": "authorization",
     "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 300
   },
   {
    "id": "thanksgiving-square",
@@ -500,7 +509,8 @@
     "status": "permit",
     "note": "City park: drone launch needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 400
   },
   {
    "id": "cedar-ridge",
@@ -529,7 +539,8 @@
     "status": "permit",
     "note": "Nature preserve: drones are not appropriate without the preserve's permission. Check airspace with a LAANC app too."
    },
-   "region": "Dallas"
+   "region": "Dallas",
+   "photoRadius": 800
   },
   {
    "id": "farmers-market",
@@ -648,7 +659,8 @@
     "status": "authorization",
     "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "photoRadius": 500
   },
   {
    "id": "fw-botanic",
@@ -677,7 +689,8 @@
     "status": "permit",
     "note": "Garden grounds: no drones without the garden's written approval, plus FAA LAANC authorization."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "photoRadius": 600
   },
   {
    "id": "kimbell",
@@ -766,7 +779,8 @@
     "status": "permit",
     "note": "City park: Fort Worth restricts drones in parks without a permit. Fort Worth also sits under DFW Class B and near Meacham, Alliance and NAS JRB Class D airspace, so get FAA LAANC authorization too."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "photoRadius": 500
   },
   {
    "id": "magnolia-ave",
@@ -795,7 +809,8 @@
     "status": "authorization",
     "note": "Most of Fort Worth is controlled airspace (DFW Class B, plus Meacham, Alliance and NAS JRB Class D). Get FAA LAANC authorization and the property owner's OK before launching."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "photoRadius": 400
   },
   {
    "id": "fw-nature-center",
@@ -824,7 +839,8 @@
     "status": "avoid",
     "note": "Wildlife refuge next to NAS JRB Fort Worth Class D airspace: drones disturb animals and need permits. Plan ground shots."
    },
-   "region": "Fort Worth"
+   "region": "Fort Worth",
+   "photoRadius": 1500
   }
  ]
 }

@@ -108,3 +108,15 @@ These matter because the app is meant to be public:
 - Sundance Square photo and film requests: https://sundancesquare.com/new-photo-form/
 - Fort Worth Botanic Garden photography: https://fwbg.org/plan-a-visit/photography/
 - Fort Worth film permits (Stockyards, Downtown, Panther Island): https://fortworth.com/film/film-permits
+
+## Sample photos
+
+Each spot shows nearby photos from Wikimedia Commons, found by location
+(`lib/services/photo_service.dart`). They are free to use with credit, so the
+app always shows the author and license under each photo. Change a spot's
+`photoRadius` in `assets/spots.json` if its photos are off-topic (smaller) or
+missing (bigger).
+
+To show the actual Google Maps photos instead, use the Google Places API
+(Place Photos). It needs a Google Cloud API key with billing, is charged per
+request, and requires Google's attribution to be shown with each photo.

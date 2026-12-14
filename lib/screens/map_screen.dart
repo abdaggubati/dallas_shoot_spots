@@ -4,6 +4,7 @@ import 'package:flutter_map/flutter_map.dart';
 import '../config.dart';
 import '../main.dart';
 import '../models/spot.dart';
+import '../widgets/photo_carousel.dart';
 import '../widgets/type_filter_bar.dart';
 import 'add_spot_screen.dart';
 import 'spot_detail_screen.dart';
@@ -114,6 +115,8 @@ class _MapScreenState extends State<MapScreen> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            PhotoCarousel(spot: s, height: 160),
+            const SizedBox(height: 10),
             Text(s.name, style: Theme.of(ctx).textTheme.titleLarge),
             Text(s.area),
             const SizedBox(height: 8),

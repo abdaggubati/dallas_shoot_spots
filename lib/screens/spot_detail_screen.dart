@@ -6,6 +6,7 @@ import '../main.dart';
 import '../models/spot.dart';
 import '../services/sun_times.dart';
 import '../services/weather_service.dart';
+import '../widgets/photo_carousel.dart';
 import '../widgets/type_filter_bar.dart';
 
 class SpotDetailScreen extends StatefulWidget {
@@ -61,6 +62,8 @@ class _SpotDetailScreenState extends State<SpotDetailScreen> {
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
         children: [
+          PhotoCarousel(spot: spot),
+          const SizedBox(height: 12),
           Text(spot.area, style: Theme.of(context).textTheme.titleMedium),
           const SizedBox(height: 8),
           Wrap(

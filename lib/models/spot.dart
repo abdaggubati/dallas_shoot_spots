@@ -90,12 +90,17 @@ class Spot {
     required this.permit,
     required this.drone,
     this.region = 'Dallas',
+    this.photoRadius = 250,
     this.userAdded = false,
     this.notes = '',
   });
 
   /// 'Dallas' or 'Fort Worth'.
   final String region;
+
+  /// How far around the pin to look for sample photos, in meters.
+  /// Bigger for large parks and gardens.
+  final int photoRadius;
 
   final String id;
   final String name;
@@ -137,6 +142,7 @@ class Spot {
             (j['drone'] as Map?)?.cast<String, dynamic>() ?? const {}),
         region: j['region'] as String? ??
             regionFor((j['lng'] as num).toDouble()),
+        photoRadius: (j['photoRadius'] as num?)?.toInt() ?? 250,
         userAdded: j['userAdded'] as bool? ?? false,
         notes: j['notes'] as String? ?? '',
       );
@@ -155,6 +161,7 @@ class Spot {
         'permit': permit.toJson(),
         'drone': drone.toJson(),
         'region': region,
+        'photoRadius': photoRadius,
         'userAdded': userAdded,
         'notes': notes,
       };
