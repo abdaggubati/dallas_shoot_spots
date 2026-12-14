@@ -1,0 +1,545 @@
+{
+ "version": 1,
+ "updated": "2026-12-13",
+ "spots": [
+  {
+   "id": "margaret-hunt-hill",
+   "name": "Margaret Hunt Hill Bridge",
+   "area": "Trinity River / West Dallas",
+   "lat": 32.781,
+   "lng": -96.8158,
+   "types": [
+    "skyline",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Sunset and blue hour, looking east at the skyline",
+   "tips": [
+    "The white arch is the subject; shoot it from the Trinity Overlook or the riverbank below.",
+    "Blue hour gives the skyline and the arch lights at the same time.",
+    "Windy on the levee; bring a sandbag for the tripod."
+   ],
+   "parking": "Street parking on Beckley Ave and in the Trinity Groves lots.",
+   "access": "Free, public",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "ronald-kirk",
+   "name": "Ronald Kirk Pedestrian Bridge",
+   "area": "Trinity River / Downtown",
+   "lat": 32.7764,
+   "lng": -96.814,
+   "types": [
+    "skyline",
+    "portrait",
+    "urban"
+   ],
+   "bestTime": "Golden hour and after sunset",
+   "tips": [
+    "Car-free bridge with a straight-on skyline view.",
+    "Benches and shade structures make easy frames for couples.",
+    "Weekend evenings get busy; arrive 45 minutes before sunset."
+   ],
+   "parking": "Lot at the Continental Ave end, near Trinity Groves.",
+   "access": "Free, public",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "reunion-tower",
+   "name": "Reunion Tower GeO-Deck",
+   "area": "Downtown (Reunion District)",
+   "lat": 32.7755,
+   "lng": -96.8089,
+   "types": [
+    "skyline",
+    "video"
+   ],
+   "bestTime": "Sunset through blue hour",
+   "tips": [
+    "Indoor and outdoor decks give 360-degree city views.",
+    "Shoot through glass with a rubber lens hood to kill reflections.",
+    "Ask the venue before bringing a tripod."
+   ],
+   "parking": "Paid garage at Hyatt Regency / Reunion.",
+   "access": "Ticketed private venue",
+   "permit": {
+    "personal": "Personal photos allowed with a ticket.",
+    "commercial": "Professional shoots need venue approval; contact Reunion Tower directly.",
+    "url": "https://reuniontower.com"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Downtown Class B airspace; LAANC authorization required, and you need the property owner's OK to launch here."
+   }
+  },
+  {
+   "id": "dealey-plaza",
+   "name": "Dealey Plaza",
+   "area": "Downtown (West End)",
+   "lat": 32.7787,
+   "lng": -96.8083,
+   "types": [
+    "urban",
+    "video"
+   ],
+   "bestTime": "Early morning for an empty plaza",
+   "tips": [
+    "Historic site; be respectful, especially near the memorials.",
+    "Classic leading lines from Elm St toward the triple underpass.",
+    "Traffic is close; stay on sidewalks and grass."
+   ],
+   "parking": "Paid lots in the West End.",
+   "access": "Free, public",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "The City lists Dealey Plaza B-roll among filming that needs a permit from the Office of Special Events.",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "pioneer-plaza",
+   "name": "Pioneer Plaza Cattle Drive",
+   "area": "Downtown",
+   "lat": 32.7758,
+   "lng": -96.8001,
+   "types": [
+    "urban",
+    "portrait",
+    "skyline"
+   ],
+   "bestTime": "Morning side light, or blue hour with city lights",
+   "tips": [
+    "Forty-plus bronze longhorns with the skyline behind.",
+    "Low angles make the herd look huge.",
+    "Next to the Pioneer Park Cemetery for quiet green backdrops."
+   ],
+   "parking": "Metered street parking and the convention center garages.",
+   "access": "Free, public",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "The City lists Pioneer Plaza B-roll among filming that needs a permit from the Office of Special Events.",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "klyde-warren",
+   "name": "Klyde Warren Park",
+   "area": "Downtown / Uptown",
+   "lat": 32.7894,
+   "lng": -96.8016,
+   "types": [
+    "portrait",
+    "urban",
+    "video"
+   ],
+   "bestTime": "Weekday mornings; evenings for lit lawns",
+   "tips": [
+    "Deck park over the freeway with skyline backdrops on both sides.",
+    "Food trucks and lawn games make good lifestyle scenes.",
+    "Large setups that block paths need a park permit."
+   ],
+   "parking": "Paid garages in the Arts District; no on-site lot.",
+   "access": "Free, public (privately operated)",
+   "permit": {
+    "personal": "Personal photography is allowed.",
+    "commercial": "Commercial filming or photography, and any gear that restricts park access, needs a permit from the park (info@klydewarrenpark.org).",
+    "url": "https://www.klydewarrenpark.org/klyde-warren-park-rules"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Park rules say drones need a Part 107 operator and a park permit, on top of FAA LAANC authorization for the Class B airspace."
+   }
+  },
+  {
+   "id": "arts-district",
+   "name": "Dallas Arts District streets",
+   "area": "Downtown (Arts District)",
+   "lat": 32.7905,
+   "lng": -96.7975,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Late afternoon; clean modern architecture after dark",
+   "tips": [
+    "Modern architecture: the red Winspear canopy, the Wyly Theatre, the Meyerson.",
+    "Flora St is walkable and quieter on weekday mornings.",
+    "Venue plazas are private; ask before shooting on them."
+   ],
+   "parking": "Arts District garages (paid).",
+   "access": "Free on public streets",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Venue plazas belong to the venues; get their permission. Blocking city sidewalks needs a city permit.",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "deep-ellum",
+   "name": "Deep Ellum murals",
+   "area": "Deep Ellum",
+   "lat": 32.7845,
+   "lng": -96.7835,
+   "types": [
+    "urban",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Overcast days or open shade in the late afternoon",
+   "tips": [
+    "Dozens of murals along Main, Elm and Commerce streets; they change often.",
+    "Walls on private buildings: keep sidewalks clear and don't block shop doors.",
+    "Neon signs make good night video B-roll."
+   ],
+   "parking": "Paid lots and meters; busy on weekend nights.",
+   "access": "Free, public streets",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Blocking sidewalks or using streets needs a city permit; private walls need the owner's OK.",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "bishop-arts",
+   "name": "Bishop Arts District",
+   "area": "Oak Cliff",
+   "lat": 32.749,
+   "lng": -96.8282,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Golden hour on the brick storefronts",
+   "tips": [
+    "Small-town brick streets, colorful murals and shop fronts.",
+    "Weekday mornings are calm; weekend afternoons are crowded.",
+    "Buy a coffee before using a caf\u00e9 front as a backdrop."
+   ],
+   "parking": "Free street parking and small lots, tight on weekends.",
+   "access": "Free, public streets",
+   "permit": {
+    "personal": "Fine from public sidewalks.",
+    "commercial": "Shop fronts are private property; ask owners. Street or sidewalk use needs a city permit.",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "arboretum",
+   "name": "Dallas Arboretum and Botanical Garden",
+   "area": "White Rock Lake",
+   "lat": 32.8233,
+   "lng": -96.7166,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Spring tulips (Dallas Blooms) and fall pumpkin season",
+   "tips": [
+    "66 acres of seasonal gardens, fountains and lake views.",
+    "Arrive at opening for the softest light and fewest people.",
+    "Check the bloom calendar before you go."
+   ],
+   "parking": "Paid on-site parking.",
+   "access": "Ticketed private garden",
+   "permit": {
+    "personal": "Personal photos with handheld cameras and phones are included with admission and parking.",
+    "commercial": "Commercial shoots cost extra; contact 214-515-6512 or arollins@dallasarboretum.org.",
+    "url": "https://www.dallasarboretum.org/visitor-information/planning-your-visit/photography-policies/"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Private garden: no drone flights without the Arboretum's written approval, plus FAA LAANC authorization."
+   }
+  },
+  {
+   "id": "white-rock-sunset-bay",
+   "name": "White Rock Lake \u2013 Sunset Bay",
+   "area": "White Rock Lake",
+   "lat": 32.8255,
+   "lng": -96.7335,
+   "types": [
+    "portrait",
+    "skyline",
+    "video"
+   ],
+   "bestTime": "Sunset over the water",
+   "tips": [
+    "Lakeside pier, pelicans in winter, and a distant skyline across the water.",
+    "Long exposures at dusk smooth the lake.",
+    "Bring bug spray in summer."
+   ],
+   "parking": "Free lot at Sunset Bay off W Lawther Dr.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "City park: launching or landing a drone needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
+   }
+  },
+  {
+   "id": "flagpole-hill",
+   "name": "Flagpole Hill",
+   "area": "White Rock Lake",
+   "lat": 32.8418,
+   "lng": -96.7215,
+   "types": [
+    "skyline",
+    "portrait"
+   ],
+   "bestTime": "Sunrise and wildflower season",
+   "tips": [
+    "One of the highest points near the lake, with open meadows.",
+    "Spring wildflowers make easy family portraits.",
+    "Watch for dogs off-leash near the dog park."
+   ],
+   "parking": "Free lot off Doran Circle.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "City park: drone launch needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
+   }
+  },
+  {
+   "id": "katy-trail",
+   "name": "Katy Trail",
+   "area": "Uptown",
+   "lat": 32.804,
+   "lng": -96.801,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Early morning before runners and cyclists",
+   "tips": [
+    "Tree-lined former rail line; benches and bridges make good frames.",
+    "Stay off the bike lane; it moves fast.",
+    "Overcast days give even light under the trees."
+   ],
+   "parking": "Street parking near Knox St and McKinney Ave.",
+   "access": "Free, public trail",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots need a city permit; Friends of the Katy Trail (214-303-1180) can advise on trail rules.",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "avoid",
+    "note": "Close to Dallas Love Field approach paths. Class B from the ground up; LAANC ceilings here are very low or zero. Plan ground shots instead."
+   }
+  },
+  {
+   "id": "fair-park",
+   "name": "Fair Park Esplanade",
+   "area": "Fair Park",
+   "lat": 32.7792,
+   "lng": -96.76,
+   "types": [
+    "urban",
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Golden hour on the Art Deco buildings",
+   "tips": [
+    "Art Deco museums, long reflecting pool and sculptures.",
+    "The Texas Star Ferris wheel is there during the State Fair.",
+    "Avoid event days unless you want crowds."
+   ],
+   "parking": "Paid lots on event days; free most other days.",
+   "access": "Free grounds (events ticketed)",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "City-managed property: commercial shoots need a city permit. The City lists a separate Fair Park contact for filming.",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "heritage-village",
+   "name": "Dallas Heritage Village",
+   "area": "Cedars / Old City Park",
+   "lat": 32.772,
+   "lng": -96.788,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Morning light on the 19th-century buildings",
+   "tips": [
+    "Historic homes, a church and a general store with the skyline behind.",
+    "Great for period or rustic portraits.",
+    "Check opening days; grounds have set hours."
+   ],
+   "parking": "Free on-site lot.",
+   "access": "Ticketed historic site",
+   "permit": {
+    "personal": "Personal photos with admission.",
+    "commercial": "Professional sessions need the village's approval and a fee; contact them before booking.",
+    "url": "https://www.dallasheritagevillage.org"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "thanksgiving-square",
+   "name": "Thanksgiving Square",
+   "area": "Downtown",
+   "lat": 32.7834,
+   "lng": -96.7977,
+   "types": [
+    "urban",
+    "portrait"
+   ],
+   "bestTime": "Midday for the spiral chapel windows",
+   "tips": [
+    "The Glory Window spiral ceiling is the signature shot; look straight up.",
+    "Quiet garden with water features in the middle of downtown.",
+    "The chapel is a place of prayer; keep it respectful."
+   ],
+   "parking": "Paid downtown garages.",
+   "access": "Free, public (nonprofit-run)",
+   "permit": {
+    "personal": "Personal photos welcome.",
+    "commercial": "Contact Thanksgiving Square before any commercial shoot.",
+    "url": "https://thanksgiving.org"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  },
+  {
+   "id": "lake-cliff",
+   "name": "Lake Cliff Park",
+   "area": "Oak Cliff",
+   "lat": 32.759,
+   "lng": -96.818,
+   "types": [
+    "portrait",
+    "skyline"
+   ],
+   "bestTime": "Spring roses and sunset",
+   "tips": [
+    "Rose garden, small lake and skyline peeking over the trees.",
+    "Less crowded than the downtown parks.",
+    "Rose garden peaks in April and October."
+   ],
+   "parking": "Free street parking.",
+   "access": "Free, public park",
+   "permit": {
+    "personal": "Personal photos and casual video are generally fine.",
+    "commercial": "Commercial shoots, B-roll and filming on City of Dallas property need a permit from the Office of Special Events (214-939-2701).",
+    "url": "https://dallascityhall.com/departments/office-special-events/Pages/Commercial-Filming.aspx"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "City park: drone launch needs a Dallas Park & Recreation permit, plus FAA LAANC authorization."
+   }
+  },
+  {
+   "id": "cedar-ridge",
+   "name": "Cedar Ridge Preserve",
+   "area": "Southwest Dallas (Joe Pool Lake)",
+   "lat": 32.6439,
+   "lng": -96.9634,
+   "types": [
+    "portrait",
+    "video"
+   ],
+   "bestTime": "Golden hour on the escarpment trails",
+   "tips": [
+    "Hill Country-style cedar and limestone trails, rare for Dallas.",
+    "Overlooks toward Joe Pool Lake.",
+    "Trails are rocky; wear proper shoes and bring water."
+   ],
+   "parking": "Free lot at the trailhead.",
+   "access": "Free nature preserve (donations welcome)",
+   "permit": {
+    "personal": "Personal photos fine on trails.",
+    "commercial": "Contact the preserve before any commercial shoot.",
+    "url": "https://www.audubondallas.org"
+   },
+   "drone": {
+    "status": "permit",
+    "note": "Nature preserve: drones are not appropriate without the preserve's permission. Check airspace with a LAANC app too."
+   }
+  },
+  {
+   "id": "farmers-market",
+   "name": "Dallas Farmers Market",
+   "area": "Downtown (Farmers Market District)",
+   "lat": 32.7766,
+   "lng": -96.7895,
+   "types": [
+    "urban",
+    "video"
+   ],
+   "bestTime": "Weekend mornings for busy market scenes",
+   "tips": [
+    "Colorful produce stalls and food hall; strong lifestyle and food B-roll.",
+    "Ask vendors before close-ups of them or their stalls.",
+    "The Shed is open-air; good open shade."
+   ],
+   "parking": "Lots around Harwood St, some paid.",
+   "access": "Free entry",
+   "permit": {
+    "personal": "Personal photos fine.",
+    "commercial": "Ask market management before commercial shoots; vendors' consent for close-ups.",
+    "url": "https://dallasfarmersmarket.org"
+   },
+   "drone": {
+    "status": "authorization",
+    "note": "Central Dallas is Class B airspace from the ground up. Get FAA LAANC authorization before any flight, recreational or Part 107. Dallas parks also restrict launching or landing on park land without a permit."
+   }
+  }
+ ]
+}

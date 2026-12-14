@@ -1,0 +1,154 @@
+import 'package:latlong2/latlong.dart';
+
+/// Kinds of shoots a spot is good for.
+enum ShootType {
+  portrait('portrait', 'Portraits'),
+  skyline('skyline', 'Skyline'),
+  urban('urban', 'Urban'),
+  video('video', 'Video');
+
+  const ShootType(this.key, this.label);
+  final String key;
+  final String label;
+
+  static ShootType? fromKey(String key) {
+    for (final t in ShootType.values) {
+      if (t.key == key) return t;
+    }
+    return null;
+  }
+}
+
+/// Drone situation at a spot.
+enum DroneStatus {
+  authorization('authorization', 'FAA authorization needed'),
+  permit('permit', 'Permit + FAA authorization'),
+  avoid('avoid', 'Avoid flying here'),
+  unknown('unknown', 'Check before flying');
+
+  const DroneStatus(this.key, this.label);
+  final String key;
+  final String label;
+
+  static DroneStatus fromKey(String? key) {
+    for (final s in DroneStatus.values) {
+      if (s.key == key) return s;
+    }
+    return DroneStatus.unknown;
+  }
+}
+
+class PermitInfo {
+  const PermitInfo({
+    required this.personal,
+    required this.commercial,
+    this.url,
+  });
+
+  final String personal;
+  final String commercial;
+  final String? url;
+
+  factory PermitInfo.fromJson(Map<String, dynamic> j) => PermitInfo(
+        personal: j['personal'] as String? ?? '',
+        commercial: j['commercial'] as String? ?? '',
+        url: j['url'] as String?,
+      );
+
+  Map<String, dynamic> toJson() => {
+        'personal': personal,
+        'commercial': commercial,
+        if (url != null) 'url': url,
+      };
+}
+
+class DroneInfo {
+  const DroneInfo({required this.status, required this.note});
+
+  final DroneStatus status;
+  final String note;
+
+  factory DroneInfo.fromJson(Map<String, dynamic> j) => DroneInfo(
+        status: DroneStatus.fromKey(j['status'] as String?),
+        note: j['note'] as String? ?? '',
+      );
+
+  Map<String, dynamic> toJson() => {'status': status.key, 'note': note};
+}
+
+class Spot {
+  const Spot({
+    required this.id,
+    required this.name,
+    required this.area,
+    required this.location,
+    required this.types,
+    required this.bestTime,
+    required this.tips,
+    required this.parking,
+    required this.access,
+    required this.permit,
+    required this.drone,
+    this.userAdded = false,
+    this.notes = '',
+  });
+
+  final String id;
+  final String name;
+  final String area;
+  final LatLng location;
+  final Set<ShootType> types;
+  final String bestTime;
+  final List<String> tips;
+  final String parking;
+  final String access;
+  final PermitInfo permit;
+  final DroneInfo drone;
+
+  /// True for spots the user created on their device.
+  final bool userAdded;
+
+  /// Free-text notes (used for user-added spots).
+  final String notes;
+
+  factory Spot.fromJson(Map<String, dynamic> j) => Spot(
+        id: j['id'] as String,
+        name: j['name'] as String,
+        area: j['area'] as String? ?? '',
+        location: LatLng(
+          (j['lat'] as num).toDouble(),
+          (j['lng'] as num).toDouble(),
+        ),
+        types: ((j['types'] as List?) ?? const [])
+            .map((e) => ShootType.fromKey(e as String))
+            .whereType<ShootType>()
+            .toSet(),
+        bestTime: j['bestTime'] as String? ?? '',
+        tips: ((j['tips'] as List?) ?? const []).cast<String>(),
+        parking: j['parking'] as String? ?? '',
+        access: j['access'] as String? ?? '',
+        permit: PermitInfo.fromJson(
+            (j['permit'] as Map?)?.cast<String, dynamic>() ?? const {}),
+        drone: DroneInfo.fromJson(
+            (j['drone'] as Map?)?.cast<String, dynamic>() ?? const {}),
+        userAdded: j['userAdded'] as bool? ?? false,
+        notes: j['notes'] as String? ?? '',
+      );
+
+  Map<String, dynamic> toJson() => {
+        'id': id,
+        'name': name,
+        'area': area,
+        'lat': location.latitude,
+        'lng': location.longitude,
+        'types': types.map((t) => t.key).toList(),
+        'bestTime': bestTime,
+        'tips': tips,
+        'parking': parking,
+        'access': access,
+        'permit': permit.toJson(),
+        'drone': drone.toJson(),
+        'userAdded': userAdded,
+        'notes': notes,
+      };
+}
