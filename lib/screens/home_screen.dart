@@ -41,9 +41,13 @@ class _HomeScreenState extends State<HomeScreen> {
       );
     }
 
+    // Phones: shorter title, compact area button, round "+" button.
+    final phone = MediaQuery.sizeOf(context).width < 600;
+
     return Scaffold(
       appBar: AppBar(
-        title: const Text(AppConfig.appName),
+        title: Text(phone ? 'DFW Spots' : AppConfig.appName),
+        titleSpacing: phone ? 12 : null,
         actions: [
           PopupMenuButton<Region>(
             tooltip: 'Choose area',
@@ -55,10 +59,14 @@ class _HomeScreenState extends State<HomeScreen> {
             ],
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 8),
-              child: Row(children: [
+              child: Row(mainAxisSize: MainAxisSize.min, children: [
                 const Icon(Icons.place_outlined, size: 20),
                 const SizedBox(width: 4),
-                Text(store.region.name),
+                ConstrainedBox(
+                  constraints: BoxConstraints(maxWidth: phone ? 110 : 200),
+                  child: Text(store.region.name,
+                      overflow: TextOverflow.ellipsis, maxLines: 1),
+                ),
                 const Icon(Icons.arrow_drop_down),
               ]),
             ),
@@ -71,13 +79,21 @@ class _HomeScreenState extends State<HomeScreen> {
         ],
       ),
       body: body,
-      floatingActionButton: FloatingActionButton.extended(
-        onPressed: () => Navigator.of(context).push(
-          MaterialPageRoute(builder: (_) => const AddSpotScreen()),
-        ),
-        icon: const Icon(Icons.add_location_alt_outlined),
-        label: const Text('Add spot'),
-      ),
+      floatingActionButton: phone
+          ? FloatingActionButton(
+              tooltip: 'Add spot',
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => const AddSpotScreen()),
+              ),
+              child: const Icon(Icons.add_location_alt_outlined),
+            )
+          : FloatingActionButton.extended(
+              onPressed: () => Navigator.of(context).push(
+                MaterialPageRoute(builder: (_) => const AddSpotScreen()),
+              ),
+              icon: const Icon(Icons.add_location_alt_outlined),
+              label: const Text('Add spot'),
+            ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tab,
         onDestinationSelected: (i) => setState(() => _tab = i),

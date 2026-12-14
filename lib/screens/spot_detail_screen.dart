@@ -64,7 +64,7 @@ class _SpotDetailScreenState extends State<SpotDetailScreen> {
       body: LayoutBuilder(builder: (context, box) {
         final wide = box.maxWidth >= 800;
         final details = ListView(
-        padding: const EdgeInsets.fromLTRB(16, 8, 16, 32),
+        padding: EdgeInsets.fromLTRB(wide ? 16 : 12, 8, wide ? 16 : 12, 32),
         children: [
           if (!wide) ...[
             PhotoGallery(spot: spot, vertical: false),

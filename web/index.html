@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Find photo and video spots around Dallas-Fort Worth, with golden hour times, weather, permits and drone rules.">
+  <meta name="theme-color" content="#E07A2F">
+
+  <!-- Add to Home Screen (iPhone and Android) -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="DFW Spots">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <link rel="icon" type="image/png" href="favicon.png">
+  <title>DFW Shoot Spots</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #FFF8F3; }
+    #loading {
+      position: fixed; inset: 0;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #8A4B1D;
+    }
+    #loading .dot {
+      width: 14px; height: 14px; border-radius: 50%;
+      background: #E07A2F; margin-bottom: 14px;
+      animation: pulse 1s ease-in-out infinite;
+    }
+    @keyframes pulse { 50% { transform: scale(1.8); opacity: .4; } }
+  </style>
+</head>
+<body>
+  <div id="loading">
+    <div class="dot"></div>
+    <div>Loading DFW Shoot Spots…</div>
+  </div>
+  <script>
+    // Remove the loading message once the app has drawn its first screen.
+    window.addEventListener('flutter-first-frame', function () {
+      var el = document.getElementById('loading');
+      if (el) el.remove();
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

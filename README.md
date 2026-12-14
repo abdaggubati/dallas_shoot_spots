@@ -124,3 +124,11 @@ missing (bigger).
 To show the actual Google Maps photos instead, use the Google Places API
 (Place Photos). It needs a Google Cloud API key with billing, is charged per
 request, and requires Google's attribution to be shown with each photo.
+
+## Mobile web
+
+The site adapts to phone screens: a shorter title, a compact area menu, a
+round "+" button, scrollable spot previews, a thumbnail strip on spot pages
+and swipe-to-browse photos. `web/index.html` and `web/manifest.json` give it
+a proper name, icon and colors when someone uses "Add to Home Screen" on an
+iPhone or Android phone.

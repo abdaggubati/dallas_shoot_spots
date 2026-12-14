@@ -97,7 +97,7 @@ class _MapScreenState extends State<MapScreen> {
         Padding(
           padding: const EdgeInsets.all(6),
           child: Text(
-            'Tip: long-press the map to add your own spot',
+            'Tip: press and hold the map to add your own spot',
             style: Theme.of(context).textTheme.bodySmall,
           ),
         ),
@@ -109,8 +109,11 @@ class _MapScreenState extends State<MapScreen> {
     showModalBottomSheet(
       context: context,
       showDragHandle: true,
-      builder: (ctx) => Padding(
-        padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
+      // Lets the sheet scroll instead of overflowing on short phone screens.
+      isScrollControlled: true,
+      useSafeArea: true,
+      builder: (ctx) => SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
         child: Column(
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
@@ -128,6 +131,8 @@ class _MapScreenState extends State<MapScreen> {
               ]),
             const SizedBox(height: 12),
             FilledButton.icon(
+              style: FilledButton.styleFrom(
+                  minimumSize: const Size.fromHeight(48)),
               onPressed: () {
                 Navigator.pop(ctx);
                 Navigator.of(context).push(MaterialPageRoute(

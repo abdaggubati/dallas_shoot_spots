@@ -176,9 +176,12 @@ class _PhotoViewerState extends State<PhotoViewer> {
   Widget build(BuildContext context) {
     final photo = widget.photos[_index];
     const white = TextStyle(color: Colors.white);
+    // On phones people swipe, so the arrow buttons are hidden there.
+    final phone = MediaQuery.sizeOf(context).width < 600;
     return Dialog.fullscreen(
       backgroundColor: Colors.black,
-      child: Stack(children: [
+      // SafeArea keeps the close button clear of phone notches.
+      child: SafeArea(child: Stack(children: [
         PageView.builder(
           controller: _pages,
           itemCount: widget.photos.length,
@@ -222,7 +225,7 @@ class _PhotoViewerState extends State<PhotoViewer> {
           child: Text('${_index + 1} / ${widget.photos.length}', style: white),
         ),
         // Arrows
-        if (_index > 0)
+        if (!phone && _index > 0)
           Positioned(
             left: 8,
             top: 0,
@@ -236,7 +239,7 @@ class _PhotoViewerState extends State<PhotoViewer> {
               ),
             ),
           ),
-        if (_index < widget.photos.length - 1)
+        if (!phone && _index < widget.photos.length - 1)
           Positioned(
             right: 8,
             top: 0,
@@ -263,12 +266,16 @@ class _PhotoViewerState extends State<PhotoViewer> {
                   ? null
                   : () => launchUrl(Uri.parse(photo.pageUrl),
                       mode: LaunchMode.externalApplication),
-              child: Text('Photo: ${photo.credit}  (tap for details)',
-                  style: white, textAlign: TextAlign.center),
+              child: Text(
+                  phone
+                      ? 'Photo: ${photo.credit}\nSwipe for more · tap for details'
+                      : 'Photo: ${photo.credit}  (tap for details)',
+                  style: white,
+                  textAlign: TextAlign.center),
             ),
           ),
         ),
-      ]),
+      ])),
     );
   }
 }
